@@ -155,6 +155,15 @@ export default function App() {
     setModalOpen(true);
   };
 
+  const whatsappText = encodeURIComponent(
+    `Hello! I am interested in Chandrarang The Embercrest, Wakad (${selectedConfig}).${
+      formData.name ? ` Name: ${formData.name}.` : ''
+    }${formData.phone ? ` Phone: ${formData.phone}.` : ''}${
+      formData.email ? ` Email: ${formData.email}.` : ''
+    }${formData.visitDate ? ` Preferred Visit Date: ${formData.visitDate}.` : ''} Please share the floorplan & cost sheet.`
+  );
+  const whatsappUrl = `https://wa.me/917744009295?text=${whatsappText}`;
+
   const handleInquirySubmit = async (e: FormEvent) => {
     e.preventDefault();
     const digitsOnly = formData.phone.replace(/\D/g, '');
@@ -182,6 +191,7 @@ export default function App() {
     } finally {
       setSubmitting(false);
       setSubmitted(true);
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     }
   };
 
@@ -202,13 +212,6 @@ export default function App() {
     if (amount >= 1_00_000) return `₹ ${(amount / 1_00_000).toFixed(2)} L`;
     return `₹ ${Math.round(amount).toLocaleString('en-IN')}`;
   };
-
-  const whatsappText = encodeURIComponent(
-    `Hello! I am interested in Chandrarang The Embercrest, Wakad (${selectedConfig}).${
-      formData.name ? ` Name: ${formData.name}.` : ''
-    }${formData.phone ? ` Phone: ${formData.phone}.` : ''} Please share the floorplan & cost sheet.`
-  );
-  const whatsappUrl = `https://wa.me/917744009295?text=${whatsappText}`;
 
   return (
     <div>
@@ -598,18 +601,31 @@ export default function App() {
                   ))}
                 </div>
 
-                <button
-                  type="button"
-                  className="btn-primary"
-                  style={{ width: '100%', justifyContent: 'center' }}
-                  onClick={() =>
-                    openModalWithConfig(
-                      `${activeResidence.label} (${activeResidence.carpetArea}) — ${activeResidence.priceGuide}`
-                    )
-                  }
-                >
-                  Request Cost Sheet &amp; Floorplan <ArrowRight size={16} />
-                </button>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    style={{ flex: '1 1 220px', justifyContent: 'center' }}
+                    onClick={() =>
+                      openModalWithConfig(
+                        `${activeResidence.label} (${activeResidence.carpetArea}) — ${activeResidence.priceGuide}`
+                      )
+                    }
+                  >
+                    Request Cost Sheet &amp; Floorplan <ArrowRight size={16} />
+                  </button>
+                  <a
+                    href={`https://wa.me/917744009295?text=${encodeURIComponent(
+                      `Hello! I would like the floorplan & cost sheet for ${activeResidence.label} (${activeResidence.carpetArea}) at Chandrarang The Embercrest, Wakad.`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary"
+                    style={{ background: '#16a34a', justifyContent: 'center' }}
+                  >
+                    <MessageCircle size={16} /> WhatsApp Enquiry
+                  </a>
+                </div>
               </div>
             </div>
           </div>
