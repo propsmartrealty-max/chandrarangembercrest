@@ -1263,18 +1263,20 @@ export default function App() {
         </div>
       </section>
 
-      {/* Wakad, West Pune & Pune Luxury Real Estate Market */}
+      {/* Pune & West Pune Luxury Real Estate Authority */}
       <section id="pune-luxury-market" className="market-section">
         <div className="container">
-          <p className="kicker">West Pune &amp; Pune Luxury Real Estate</p>
+          <p className="kicker">Pune Luxury Real Estate • West Pune Benchmark</p>
           <h2 className="section-heading">
-            The Benchmark for Ultra-Luxury Homes in Wakad &amp; West Pune.
+            Pune’s Premier Address for Ultra-Luxury &amp; Premium Residences.
           </h2>
-          <p style={{ color: 'var(--text-muted-dark)', maxWidth: '68ch', fontSize: '0.96rem' }}>
-            Positioned at the intersection of Wakad Central, Hinjewadi IT Park, Baner, Balewadi
-            High Street, and Aundh, Chandrarang The Embercrest is engineered for discerning
-            homebuyers and NRI investors seeking low-density 3 BHK, 4 BHK, and 5 BHK sky
-            residences in Pune.
+          <p style={{ color: 'var(--text-muted-dark)', maxWidth: '72ch', fontSize: '0.98rem', lineHeight: 1.8 }}>
+            Across Pune’s luxury real estate landscape—from Koregaon Park, Boat Club Road, and
+            Kalyani Nagar to West Pune’s booming IT and lifestyle corridor of Wakad, Hinjewadi,
+            Baner, Balewadi High Street, and Aundh—<strong>Chandrarang The Embercrest</strong>{' '}
+            sets a rare benchmark. With 3 iconic G+30 towers on 3.21 acres, only 4 corner homes
+            per floor, and 3, 4 &amp; 5 BHK sky duplexes up to 3,120 sq.ft., it delivers
+            generational luxury in Pune’s highest-appreciating residential corridor.
           </p>
 
           <div className="market-grid">
