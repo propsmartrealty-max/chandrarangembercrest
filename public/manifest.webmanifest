@@ -1,0 +1,16 @@
+{
+  "name": "Chandrarang The Embercrest | Wakad, Pune",
+  "short_name": "Embercrest",
+  "description": "Ultra-luxury 3, 4 & 5 BHK residences and sky duplexes across 3.21 acres in Wakad Central, Pune. MahaRERA: PR1260002501760.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdf9",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/official/logo/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

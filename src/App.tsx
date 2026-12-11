@@ -92,6 +92,7 @@ export default function App() {
     visitDate: '',
   });
   const [formError, setFormError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
@@ -154,7 +155,7 @@ export default function App() {
     setModalOpen(true);
   };
 
-  const handleInquirySubmit = (e: FormEvent) => {
+  const handleInquirySubmit = async (e: FormEvent) => {
     e.preventDefault();
     const digitsOnly = formData.phone.replace(/\D/g, '');
     if (digitsOnly.length < 10) {
@@ -162,7 +163,26 @@ export default function App() {
       return;
     }
     setFormError('');
-    setSubmitted(true);
+    setSubmitting(true);
+    try {
+      await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email,
+          configuration: selectedConfig,
+          visitDate: formData.visitDate,
+          source: modalOpen ? 'dossier_modal' : 'private_viewing_form',
+        }),
+      });
+    } catch {
+      // Fallback to confirmation + WhatsApp handoff if offline/local preview
+    } finally {
+      setSubmitting(false);
+      setSubmitted(true);
+    }
   };
 
   // EMI Calculation for active residence
@@ -1227,9 +1247,11 @@ export default function App() {
                     <button
                       type="submit"
                       className="btn-primary"
+                      disabled={submitting}
                       style={{ width: '100%', justifyContent: 'center' }}
                     >
-                      Confirm Private Appointment <ArrowRight size={16} />
+                      {submitting ? 'Confirming Appointment...' : 'Confirm Private Appointment'}{' '}
+                      <ArrowRight size={16} />
                     </button>
                   </div>
                 </form>
@@ -1618,9 +1640,11 @@ export default function App() {
                   <button
                     type="submit"
                     className="btn-primary"
+                    disabled={submitting}
                     style={{ width: '100%', justifyContent: 'center' }}
                   >
-                    Send Architectural Dossier <ArrowRight size={16} />
+                    {submitting ? 'Sending Dossier...' : 'Send Architectural Dossier'}{' '}
+                    <ArrowRight size={16} />
                   </button>
                 </div>
               </form>
