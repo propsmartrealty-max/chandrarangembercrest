@@ -258,6 +258,186 @@ const PAGES = [
     ],
   },
   {
+    slug: '3-bhk-duplex-wakad',
+    title: 'Chandrarang Embercrest 3 BHK Sky Duplex in Wakad | 1,862 Sq.Ft. | ₹ 3.63 Cr*',
+    description:
+      'Explore 3 BHK Sky Duplexes (1,862 sq.ft. RERA carpet) at Chandrarang The Embercrest, Kaspate Wasti, Wakad, Pune. Two-level vertical living across G+30 towers. MahaRERA: PR1260002501760.',
+    keywords:
+      'Chandrarang Embercrest 3 BHK duplex, 3 BHK duplex Wakad Pune, 1862 sq ft duplex Wakad, two level apartment Wakad Central, PR1260002501760',
+    h1: '3 BHK Sky Duplexes in Wakad — Chandrarang The Embercrest',
+    kicker: 'Double-Level Sky Living • 1,862 Sq.Ft. • ₹ 3.63 Cr* Onwards',
+    image: '/official/floorplans/3bhk_detailed_dimensions.webp',
+    ctaHash: '/#residences',
+    ctaLabel: 'Explore 3 BHK Duplex Specs & EMI Plan',
+    highlights: [
+      'RERA Carpet Area: 1,862 Sq.Ft. across Two Connected Sky Levels',
+      'Indicative Price: ₹ 3.63 Cr* Onwards • Possession Target Dec 2029',
+      'Distinct Formal Lower Salon & Private Upper Bedroom Tier',
+      'Zero Shared Walls • 3-Level Covered Parking + Podium',
+    ],
+    body: 'For families seeking villa-style separation of entertaining and private living high above Wakad, the 3 BHK Sky Duplex at Chandrarang The Embercrest pairs double-level proportions with 60+ resort amenities.',
+    specs: [
+      ['RERA Carpet Area', '1,862 Sq.Ft. two-level duplex layout'],
+      ['Indicative Price', '₹ 3.63 Cr* Onwards (Flexipay options available)'],
+      ['Floorplate Density', 'Low-density G+30 towers • Limited sky collection'],
+      ['MahaRERA Registration', 'PR1260002501760 • Target Possession Dec 2029'],
+    ],
+    faqs: [
+      {
+        q: 'What is the carpet area and price of the 3 BHK Duplex at Chandrarang Embercrest?',
+        a: 'The 3 BHK Sky Duplex offers 1,862 sq.ft. of RERA carpet area starting at ₹ 3.63 Cr* onwards.',
+      },
+      {
+        q: 'Does the 3 BHK Duplex include covered parking?',
+        a: 'Yes, the estate includes 3 dedicated levels of covered parking with EV charging provisions.',
+      },
+    ],
+  },
+  {
+    slug: '4-bhk-duplex-wakad',
+    title: 'Chandrarang Embercrest 4 BHK Sky Duplex in Wakad | 2,048–2,920 Sq.Ft. | ₹ 3.99 Cr*',
+    description:
+      'Discover bespoke 4 BHK Sky Duplexes (2,048–2,920 sq.ft. carpet) at Chandrarang The Embercrest, Wakad, Pune. Starting ₹ 3.99 Cr* to ₹ 5.69 Cr* onwards. MahaRERA: PR1260002501760.',
+    keywords:
+      'Chandrarang Embercrest 4 BHK duplex, 4 BHK duplex Wakad Pune, 2048 sq ft duplex Wakad, 2920 sq ft sky villa Wakad, PR1260002501760',
+    h1: '4 BHK Sky Duplexes in Wakad — Chandrarang The Embercrest',
+    kicker: 'Bespoke Sky Villas • 2,048 – 2,920 Sq.Ft. • ₹ 3.99 – 5.69 Cr*',
+    image: '/official/floorplans/4bhk_detailed_dimensions.webp',
+    ctaHash: '/#residences',
+    ctaLabel: 'View 4 BHK Duplex Pricing & Cost Sheet',
+    highlights: [
+      'RERA Carpet Area: 2,048 – 2,920 Sq.Ft. Panoramic Duplex Villas',
+      'Indicative Price: ₹ 3.99 – 5.69 Cr* Onwards',
+      'Double-Height Entertaining Zone & Multiple Master Suites',
+      'Panoramic Corner Views Over Wakad, Baner & Western Horizon',
+    ],
+    body: 'Spanning 2,048 to 2,920 sq.ft., the 4 BHK Sky Duplexes at Chandrarang The Embercrest deliver expansive multi-generational luxury for Pune’s CXOs, entrepreneurs, and NRI families.',
+    specs: [
+      ['RERA Carpet Area', '2,048 – 2,920 Sq.Ft. across two sky tiers'],
+      ['Indicative Price', '₹ 3.99 – 5.69 Cr* Onwards'],
+      ['Living & Suites', 'Double-height salon, multiple master suites & utility'],
+      ['MahaRERA & Possession', 'PR1260002501760 • Target Possession Dec 2029'],
+    ],
+    faqs: [
+      {
+        q: 'What sizes are available in the 4 BHK Duplex at Chandrarang Embercrest?',
+        a: '4 BHK Sky Duplexes range from 2,048 sq.ft. to 2,920 sq.ft. carpet area, priced from ₹ 3.99 Cr* to ₹ 5.69 Cr* onwards.',
+      },
+      {
+        q: 'How can I book a private tour for the 4 BHK Duplex?',
+        a: 'Call +91 77440 09295 or submit the Private Viewing form for a curated walkthrough.',
+      },
+    ],
+  },
+  {
+    slug: 'maharera-pr1260002501760-possession',
+    title: 'Chandrarang Embercrest MahaRERA PR1260002501760 | Possession Dec 2029 & Developer',
+    description:
+      'Official MahaRERA details (PR1260002501760), Dec 2029 possession timeline, and Chandrarang Group (Est. 1992, 4.5M+ sq.ft. delivered) credentials for The Embercrest, Wakad.',
+    keywords:
+      'Chandrarang Embercrest MahaRERA PR1260002501760, Chandrarang Embercrest possession date Dec 2029, Chandrarang Group Pune reviews, Chandrarang Developers Wakad',
+    h1: 'MahaRERA PR1260002501760 & Possession — Chandrarang Embercrest',
+    kicker: 'RERA Verified • Chandrarang Group (Est. 1992 • 4.5M+ Sq.Ft.)',
+    image: '/official/rera/PR1260002501760.webp',
+    ctaHash: '/#private-viewing',
+    ctaLabel: 'Request Official RERA Dossier & Legal Disclosures',
+    highlights: [
+      'MahaRERA Project Registration No.: PR1260002501760',
+      'Target Possession Timeline: December 2029',
+      'Developer: Chandrarang Group (Est. 1992 • 4.5M+ Sq.Ft. Delivered in Pune)',
+      'Site: Kapate, Waghmare Rd, Kaspate Wasti, Wakad, Pune 411057',
+    ],
+    body: 'Chandrarang The Embercrest is registered under the Maharashtra Real Estate Regulatory Authority (MahaRERA: PR1260002501760), backed by Chandrarang Group’s three-decade legacy of timely Pune deliveries.',
+    specs: [
+      ['MahaRERA Registration', 'PR1260002501760 (Verified on maharera.maharashtra.gov.in)'],
+      ['Target Possession', 'December 2029'],
+      ['Developer Track Record', 'Chandrarang Group (Est. 1992 • 4.5M+ Sq.Ft. Delivered)'],
+      ['Land & Towers', '3.21 Acres • 3 Iconic G+30 Towers • 4 Homes Per Floor'],
+    ],
+    faqs: [
+      {
+        q: 'How can I verify Chandrarang The Embercrest on MahaRERA?',
+        a: 'Search Registration No. PR1260002501760 on maharera.maharashtra.gov.in or scan the official QR code in the website footer.',
+      },
+      {
+        q: 'When is possession expected for Chandrarang The Embercrest Wakad?',
+        a: 'Target possession is scheduled for December 2029.',
+      },
+    ],
+  },
+  {
+    slug: 'sample-flat-gallery-wakad',
+    title: 'Chandrarang Embercrest Gallery, Sample Flat & 30-Storey Elevation | Wakad',
+    description:
+      'Browse the complete official photo gallery, interior salon perspectives, podium pool renders, and 30-storey tower elevations of Chandrarang The Embercrest, Wakad, Pune.',
+    keywords:
+      'Chandrarang Embercrest gallery, Chandrarang Embercrest sample flat, Embercrest Wakad photos, 30 storey tower Wakad Pune',
+    h1: 'Official Photo Gallery & Architectural Elevations — Embercrest Wakad',
+    kicker: '12+ Official Renders • Interiors, Towers & Podium Sanctuary',
+    image: '/official/gallery/g2.webp',
+    ctaHash: '/#gallery',
+    ctaLabel: 'Open Full-Screen Lightbox Gallery',
+    highlights: [
+      '3 Sculptural G+30 High-Rise Tower Elevations & Twilight Facades',
+      'Grand Living-Dining Salons, Master Suites & Cantilevered Sky Decks',
+      'Elevated Podium Pool, Arrival Court & Clubhouse Interiors',
+      'Book a Private Sample Residence Walkthrough in Wakad Central',
+    ],
+    body: 'Explore the complete visual archive of Chandrarang The Embercrest—from warm travertine and walnut living salons to the elevated podium pool and twilight tower elevations.',
+    specs: [
+      ['Architectural Style', 'Contemporary G+30 high-rise with warm bronze & stone accents'],
+      ['Interior Craft', 'Large-format Italian marble-finish flooring & acoustic glazing'],
+      ['Outdoor Living', 'Cantilevered sky decks extending living salons outdoors'],
+      ['Sample Flat Visits', 'Daily 10:00 AM – 7:30 PM at Kaspate Wasti, Wakad'],
+    ],
+    faqs: [
+      {
+        q: 'Can I visit the sample residence at Chandrarang Embercrest, Wakad?',
+        a: 'Yes, private walkthroughs are available daily from 10:00 AM to 7:30 PM. Call +91 77440 09295 or book online.',
+      },
+      {
+        q: 'Are the gallery images official project renders?',
+        a: 'Yes, all gallery, amenity, master plan, and floor plan visuals are sourced directly from official project assets.',
+      },
+    ],
+  },
+  {
+    slug: 'hinjewadi-baner-balewadi-connectivity',
+    title: 'Chandrarang Embercrest Connectivity | Hinjewadi IT Park, Baner, Balewadi & Metro',
+    description:
+      'Seamless connectivity from Chandrarang The Embercrest, Wakad to Hinjewadi IT Park, Baner, Balewadi High Street, Aundh, Mumbai–Pune Expressway & Pune Metro Line 3.',
+    keywords:
+      'luxury flats near Hinjewadi IT Park, apartments near Baner Balewadi High Street, Wakad Metro Line 3 flats, Aundh Wakad Link Road residences',
+    h1: 'Hinjewadi IT Park, Baner & Metro Connectivity — Embercrest Wakad',
+    kicker: 'West Pune’s Premier IT, Retail & Transit Hub',
+    image: '/official/banners/deskban2.webp',
+    ctaHash: '/#neighborhood',
+    ctaLabel: 'Explore Connectivity Matrix & Location Map',
+    highlights: [
+      '2 Mins Wakad Chowk • 3 Mins Aundh Junction • 5 Mins Bhujbal Chowk Metro',
+      '5–10 Mins Phoenix Mall of the Millennium • 11 Mins Balewadi High Street',
+      '17 Mins Hinjewadi Rajiv Gandhi Infotech Park (Phases 1, 2 & 3)',
+      '6 Mins Mumbai–Pune Expressway • 45 Mins Pune International Airport',
+    ],
+    body: 'Positioned at the heart of West Pune’s growth triangle, Chandrarang The Embercrest offers effortless daily commutes to Hinjewadi IT Park, Baner, Balewadi, and Aundh while preserving residential calm.',
+    specs: [
+      ['IT & Corporate', 'Hinjewadi IT Park (17 Mins) • Amar Tech Park & Baner Offices'],
+      ['Metro & Highway', 'Bhujbal Chowk Metro (5 Mins) • Mumbai–Pune Expressway (6 Mins)'],
+      ['Retail & Dining', 'Phoenix Mall of the Millennium (5–10 Mins) • Balewadi High St (11 Mins)'],
+      ['Schools & Hospitals', 'Walnut School, EuroSchool, Indira College, Jupiter & Manipal'],
+    ],
+    faqs: [
+      {
+        q: 'How far is Hinjewadi IT Park from Chandrarang The Embercrest?',
+        a: 'Hinjewadi Rajiv Gandhi Infotech Park is approximately 17 minutes away via the Wakad–Hinjewadi corridor.',
+      },
+      {
+        q: 'Which metro stations serve Chandrarang The Embercrest?',
+        a: 'The upcoming Bhujbal Chowk / Wakad Metro Station (Pink Line) and Pune Metro Line 3 (Hinjewadi–Shivajinagar) are within 5 minutes.',
+      },
+    ],
+  },
+  {
     slug: 'west-pune-luxury-residences',
     title: 'Most Luxury Residences in West Pune & Pune Real Estate | Chandrarang Embercrest',
     description:
@@ -290,6 +470,42 @@ const PAGES = [
       {
         q: 'Who is the developer of Chandrarang The Embercrest?',
         a: 'Chandrarang Group (est. 1992), a trusted Pune real estate developer with over 4.5 million sq.ft. of completed residential and commercial landmarks.',
+      },
+    ],
+  },
+  {
+    slug: 'nri-hni-investment-wakad-pune',
+    title: 'NRI & HNI Luxury Real Estate Investment in Wakad, Pune | Chandrarang Embercrest',
+    description:
+      'Why NRIs, CXOs, and HNI investors choose Chandrarang The Embercrest in Wakad, Pune: 3.21-acre low-density landmark, 4 homes/floor, MahaRERA PR1260002501760, and strong West Pune yields.',
+    keywords:
+      'NRI property investment Wakad Pune, HNI luxury flats West Pune, best real estate investment Pune 2026, luxury rental yield Hinjewadi Wakad',
+    h1: 'NRI & HNI Luxury Investment — Chandrarang The Embercrest, Wakad',
+    kicker: 'High-Appreciation West Pune Asset • MahaRERA PR1260002501760',
+    image: '/official/gallery/g7.webp',
+    ctaHash: '/#pune-luxury-market',
+    ctaLabel: 'Explore Investment & EMI Calculator',
+    highlights: [
+      'Scarcity Value: Only 4 Corner Homes Per Floor on a 3.21-Acre Wakad Estate',
+      'Corporate Rental Demand from Hinjewadi IT Park, Baner & Aundh',
+      'Flexipay Payment Plans & Early-Buy Benefits up to 5 BHK Crown Duplexes',
+      'Dedicated Virtual Site Visits & NRI Concierge Desk (+91 77440 09295)',
+    ],
+    body: 'With large-format 3, 4 & 5 BHK sky residences in short supply across Wakad Central, Chandrarang The Embercrest offers rare architectural scarcity, strong corporate tenant demand, and long-term capital appreciation.',
+    specs: [
+      ['Asset Class', 'Ultra-luxury 3, 4 & 5 BHK low-density high-rise (1,284–3,120 Sq.Ft.)'],
+      ['Ticket Size', '₹ 1.91 Cr* to ₹ 5.89 Cr* Onwards'],
+      ['NRI Support', 'Virtual walkthroughs, Flexipay plans & RERA-transparent documentation'],
+      ['Growth Drivers', 'Pune Metro Line 3, Phoenix Mall of the Millennium & Hinjewadi IT'],
+    ],
+    faqs: [
+      {
+        q: 'Can NRIs book a residence remotely at Chandrarang The Embercrest?',
+        a: 'Yes, our Private Concierge Desk (+91 77440 09295) arranges live virtual site tours, digital floorplan walkthroughs, and NRI banking/home loan coordination.',
+      },
+      {
+        q: 'Why does low-density (4 homes per floor) matter for resale and rental value?',
+        a: 'Ultra-low-density corner apartments with zero shared walls are scarce in West Pune and command premium corporate leases and resale appreciation.',
       },
     ],
   },
