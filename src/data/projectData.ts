@@ -1,0 +1,290 @@
+export interface ResidenceConfig {
+  id: '3bhk' | '4bhk' | '3bhk-duplex' | '4bhk-duplex' | '5bhk-duplex';
+  label: string;
+  badge: string;
+  title: string;
+  tagline: string;
+  carpetArea: string;
+  priceGuide: string;
+  floorDensity: string;
+  orientation: string;
+  image: string;
+  floorplanImage: string;
+  highlights: string[];
+}
+
+export interface GalleryItem {
+  id: string;
+  src: string;
+  title: string;
+  category: 'Exterior & Towers' | 'Interiors & Living' | 'Skyline & Podium';
+}
+
+export interface AmenityVisualItem {
+  title: string;
+  category: 'Wellness' | 'Clubhouse' | 'Landscape' | 'Recreation';
+  description: string;
+  image: string;
+}
+
+export const PROJECT_META = {
+  name: 'Chandrarang The Embercrest',
+  developer: 'Chandrarang Group (Est. 1992)',
+  location: 'Kapate, Waghmare Rd, Kaspate Wasti, Wakad, Pune 411057',
+  rera: 'PR1260002501760',
+  reraQr: '/official/rera/PR1260002501760.webp',
+  possession: 'Dec 2029',
+  landParcel: '3.21 Acres',
+  towers: '3 Iconic Towers',
+  storeys: 'G + 30 Storeys',
+  parking: '3-Level Parking + Podium',
+  perFloor: '4 Residences Per Floor',
+  amenitiesCount: '60+ Amenities',
+  startingPrice: '₹ 1.91 Cr* Onwards',
+};
+
+export const HERO_BANNERS = [
+  {
+    src: '/official/banners/deskban1.webp',
+    alt: 'Chandrarang The Embercrest Wakad — Iconic 30-storey architectural facade',
+  },
+  {
+    src: '/official/banners/deskban2.webp',
+    alt: 'Chandrarang The Embercrest Wakad — Podium & tower elevation',
+  },
+  {
+    src: '/official/banners/banner1.webp',
+    alt: 'Chandrarang The Embercrest Wakad — Evening luxury perspective',
+  },
+];
+
+export const RESIDENCES: ResidenceConfig[] = [
+  {
+    id: '3bhk',
+    label: '3 BHK',
+    badge: 'Corner Residences • 4 Per Floor',
+    title: '3 BHK Palatial Residence',
+    tagline:
+      'Designed for natural light and cross-ventilation, featuring a generous living-dining expanse opening onto a private deck.',
+    carpetArea: '1,284 – 1,392 Sq.Ft.',
+    priceGuide: '₹ 1.91 – 2.05 Cr* Onwards',
+    floorDensity: '4 Corner Homes / Floor',
+    orientation: 'East / West Vastu Aligned',
+    image: '/official/gallery/g1.webp',
+    floorplanImage: '/official/floorplans/3_BHK_1284_1392.webp',
+    highlights: [
+      'Zero Shared Walls',
+      'Private Entrance Foyer',
+      'Expansive Living Deck',
+      '3-Sided Natural Daylight',
+    ],
+  },
+  {
+    id: '4bhk',
+    label: '4 BHK',
+    badge: 'Flagship Sky Residences',
+    title: '4 BHK Signature Residence',
+    tagline:
+      'Expansive proportions crafted for multi-generational grace, pairing a grand formal salon with a serene master wing.',
+    carpetArea: '1,851 Sq.Ft.',
+    priceGuide: '₹ 2.77 Cr* Onwards',
+    floorDensity: '4 Corner Homes / Floor',
+    orientation: 'Dual-Aspect Skyline Views',
+    image: '/official/gallery/g2.webp',
+    floorplanImage: '/official/floorplans/4_BHK_1851.webp',
+    highlights: [
+      '1,851 Sq.Ft. Pure Carpet',
+      'Grand Living & Dining Salon',
+      'Dedicated Utility & Staff Zone',
+      'Panoramic Balcony Deck',
+    ],
+  },
+  {
+    id: '3bhk-duplex',
+    label: '3 BHK Duplex',
+    badge: 'Double-Level Sky Living',
+    title: '3 BHK Sky Duplex',
+    tagline:
+      'Two-level vertical living with distinct entertaining and private bedroom tiers, offering villa-like privacy high above Wakad.',
+    carpetArea: '1,862 Sq.Ft.',
+    priceGuide: '₹ 3.63 Cr* Onwards',
+    floorDensity: 'Limited Sky Collection',
+    orientation: 'Elevated Horizon Aspect',
+    image: '/official/gallery/g4.webp',
+    floorplanImage: '/official/floorplans/3bhk_detailed_dimensions.webp',
+    highlights: [
+      'Double-Level Spatial Zoning',
+      'Internal Sculptural Staircase',
+      'Private Upper Lounge',
+      'Expansive Sky Views',
+    ],
+  },
+  {
+    id: '4bhk-duplex',
+    label: '4 BHK Duplex',
+    badge: 'Bespoke Sky Villas',
+    title: '4 BHK Signature Duplex',
+    tagline:
+      'Architectural duplexes spanning 2,048 to 2,920 sq.ft. of carpet area—crafted for discerning families seeking grandeur at altitude.',
+    carpetArea: '2,048 – 2,920 Sq.Ft.',
+    priceGuide: '₹ 3.99 – 5.69 Cr* Onwards',
+    floorDensity: 'Ultra-Private Upper Tiers',
+    orientation: 'Panoramic Corner Aspect',
+    image: '/official/gallery/g5.webp',
+    floorplanImage: '/official/floorplans/4bhk_detailed_dimensions.webp',
+    highlights: [
+      '2,048 – 2,920 Sq.Ft. Carpet',
+      'Double-Height Entertaining Zone',
+      'Multiple Master Suites',
+      '3-Level Podium Parking Access',
+    ],
+  },
+  {
+    id: '5bhk-duplex',
+    label: '5 BHK Duplex',
+    badge: 'The Crown Penthouse Tier',
+    title: '5 BHK Crown Duplex',
+    tagline:
+      'The pinnacle of Chandrarang Embercrest—3,120 sq.ft. of uninterrupted luxury crowning the 30-storey skyline of Wakad.',
+    carpetArea: '3,120 Sq.Ft.',
+    priceGuide: '₹ 5.89 Cr* Onwards',
+    floorDensity: 'Limited Crown Edition',
+    orientation: '270° Skyline Vista',
+    image: '/official/gallery/g7.webp',
+    floorplanImage: '/official/floorplans/5_BHK_Duplex_3120.webp',
+    highlights: [
+      '3,120 Sq.Ft. Carpet Area',
+      'Crown-Tier Skyline Views',
+      'Formal & Informal Living Lounges',
+      'Bespoke Luxury Specifications',
+    ],
+  },
+];
+
+export const MASTER_PLANS = [
+  {
+    id: 'master',
+    title: 'Master Site Layout (3.21 Acres)',
+    subtitle: '3 Iconic G+30 Towers • Vehicle-Free Podium • Clubhouse & Pool',
+    src: '/official/floorplans/masterplan.webp',
+  },
+  {
+    id: '3bhk-plan',
+    title: '3 BHK Unit Plan (1,284 – 1,392 Sq.Ft.)',
+    subtitle: 'Corner Placement • 4 Residences Per Floor • ₹ 1.91 Cr* Onwards',
+    src: '/official/floorplans/3_BHK_1284_1392.webp',
+  },
+  {
+    id: '3bhk-dims',
+    title: '3 BHK Detailed Room Dimensions',
+    subtitle: "Living/Dining 23'0\"×12'0\" • Master 12'0\"×13'11\" • Dual Balconies",
+    src: '/official/floorplans/3bhk_detailed_dimensions.webp',
+  },
+  {
+    id: '4bhk-plan',
+    title: '4 BHK Unit Plan (1,851 Sq.Ft.)',
+    subtitle: 'Expansive Living-Dining & Master Suite Wing • ₹ 2.77 Cr* Onwards',
+    src: '/official/floorplans/4_BHK_1851.webp',
+  },
+  {
+    id: '4bhk-dims',
+    title: '4 BHK Detailed Room Dimensions',
+    subtitle: "Living/Dining 24'7\"×13'1\" • Kitchen+Store 16'2\"×9'0\" • Walk-in Wardrobe",
+    src: '/official/floorplans/4bhk_detailed_dimensions.webp',
+  },
+  {
+    id: '5bhk-plan',
+    title: '5 BHK Crown Duplex Plan (3,120 Sq.Ft.)',
+    subtitle: 'Two-Level Sky Villa Layout • ₹ 5.89 Cr* Onwards',
+    src: '/official/floorplans/5_BHK_Duplex_3120.webp',
+  },
+];
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  { id: 'g1', src: '/official/gallery/g1.webp', title: 'Grand Architectural Elevation', category: 'Exterior & Towers' },
+  { id: 'g2', src: '/official/gallery/g2.webp', title: 'Living & Dining Salon', category: 'Interiors & Living' },
+  { id: 'g3', src: '/official/gallery/g3.webp', title: 'Podium Landscape & Arrival Court', category: 'Skyline & Podium' },
+  { id: 'g4', src: '/official/gallery/g4.webp', title: 'Master Suite & Sky Deck', category: 'Interiors & Living' },
+  { id: 'g5', src: '/official/gallery/g5.webp', title: 'Double-Height Sky Lounge', category: 'Interiors & Living' },
+  { id: 'g6', src: '/official/gallery/g6.webp', title: 'Twilight Tower Facade', category: 'Exterior & Towers' },
+  { id: 'g7', src: '/official/gallery/g7.webp', title: 'Crown Penthouse Perspective', category: 'Exterior & Towers' },
+  { id: 'g8', src: '/official/gallery/g8.webp', title: 'Podium Pool & Evening Deck', category: 'Skyline & Podium' },
+  { id: 'w1', src: '/official/gallery/w1.webp', title: 'Signature Arrival Boulevard', category: 'Exterior & Towers' },
+  { id: 'w2', src: '/official/gallery/w2.webp', title: 'Curated Interior Detail', category: 'Interiors & Living' },
+  { id: 'w3', src: '/official/gallery/w3.webp', title: 'Elevated Podium Sanctuary', category: 'Skyline & Podium' },
+  { id: 'w4', src: '/official/gallery/w4.webp', title: 'Skyline Terrace Lounge', category: 'Skyline & Podium' },
+];
+
+export const AMENITIES: AmenityVisualItem[] = [
+  {
+    title: 'Grand Clubhouse',
+    category: 'Clubhouse',
+    description: 'Multi-level residents’ club featuring private lounges, social salons, and curated lifestyle spaces.',
+    image: '/official/amenities/clubhouse.webp',
+  },
+  {
+    title: 'Swimming Pool & Kids’ Pool',
+    category: 'Wellness',
+    description: 'Resort-style swimming pool with lounging deck, cabanas, and dedicated kids’ splash zone.',
+    image: '/official/amenities/swimmingpool.webp',
+  },
+  {
+    title: 'High-Tech Gymnasium',
+    category: 'Wellness',
+    description: 'Fully equipped fitness studio with cardio, strength, and functional training zones.',
+    image: '/official/amenities/gymnasium.webp',
+  },
+  {
+    title: 'Private Mini Theatre',
+    category: 'Recreation',
+    description: 'Acoustically tuned private screening room for family cinema evenings and sports.',
+    image: '/official/amenities/minitheatre.webp',
+  },
+  {
+    title: 'Indoor Games Arena',
+    category: 'Recreation',
+    description: 'Air-conditioned indoor recreation suite with billiards, table tennis, and board games.',
+    image: '/official/amenities/indoorgamesarea.webp',
+  },
+  {
+    title: 'Multipurpose Banquet Hall',
+    category: 'Clubhouse',
+    description: 'Elegant celebration hall and party lawn designed for private gatherings and milestones.',
+    image: '/official/amenities/multipurposehall.webp',
+  },
+  {
+    title: 'Open-Air Seating & Gazebo',
+    category: 'Landscape',
+    description: 'Shaded landscaped sit-outs and gazebo courts across the vehicle-free podium.',
+    image: '/official/amenities/openairseating.webp',
+  },
+  {
+    title: 'Senior Citizens’ Plaza',
+    category: 'Landscape',
+    description: 'Tranquil botanical court with reflexology pathways and comfortable shaded seating.',
+    image: '/official/amenities/seniorcitizensplaza.webp',
+  },
+  {
+    title: 'Amphitheatre Stage',
+    category: 'Landscape',
+    description: 'Stepped outdoor amphitheatre for cultural evenings, community events, and starlight gatherings.',
+    image: '/official/amenities/amphitheatrestage.webp',
+  },
+  {
+    title: 'Multipurpose Sports Court',
+    category: 'Wellness',
+    description: 'Dedicated outdoor court for basketball, pickleball, and active evening recreation.',
+    image: '/official/amenities/multipurposecourt.webp',
+  },
+];
+
+export const CONNECTIVITY = [
+  { place: 'Wakad Chowk', category: 'Central Hub', time: '02 Mins' },
+  { place: 'Aundh Junction', category: 'Arterial Link', time: '03 Mins' },
+  { place: 'Upcoming Wakad / Bhujbal Chowk Metro', category: 'Pink Line Metro', time: '05 Mins' },
+  { place: 'Walnut School & EuroSchool', category: 'Premier Education', time: '05 Mins' },
+  { place: 'Phoenix Mall of the Millennium', category: 'Luxury Retail & Dining', time: '05 – 10 Mins' },
+  { place: 'Balewadi High Street', category: 'Fine Dining & Nightlife', time: '11 Mins' },
+  { place: 'Jupiter & Manipal Hospital', category: 'Multi-Specialty Healthcare', time: '13 Mins' },
+  { place: 'Hinjewadi IT Park', category: 'Global Tech Corridor', time: '17 Mins' },
+];
