@@ -10,6 +10,12 @@ Allow: /
 User-agent: Googlebot-Mobile
 Allow: /
 
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
 User-agent: Google-InspectionTool
 Allow: /
 
@@ -22,7 +28,13 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
+User-agent: Storebot-Google
+Allow: /
+
 User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 User-agent: Bingbot

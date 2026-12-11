@@ -428,7 +428,7 @@ ${urls
     <loc>${BASE_URL}${u}</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="${BASE_URL}${u}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${u}" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>${idx === 0 ? '1.0' : '0.9'}</priority>
   </url>`
