@@ -392,56 +392,56 @@ export const FAQS: FaqItem[] = [
 
 export const MARKET_CORRIDORS = [
   {
-    region: 'Wakad Central & Kaspate Wasti',
+    region: 'West Pune (Wakad • Hinjewadi • Baner • Aundh)',
     highlights: [
-      '3 BHK & 4 BHK Ultra-Luxury Flats in Wakad',
-      'G+30 High-Rise Towers on 3.21 Acres',
-      '4 Corner Residences Per Floor (Zero Shared Walls)',
-      'Datta Mandir Rd, Bhujbal Chowk & Phoenix Mall',
+      'Wakad Central & Kaspate Wasti Flagship Landmark',
+      'Hinjewadi IT Park (Phases 1, 2 & 3) Executive Corridor',
+      'Baner, Balewadi High Street & Aundh Link Road',
+      'Bavdhan, Pashan, Sus & Mahalunge Growth Belt',
     ],
   },
   {
-    region: 'Hinjewadi IT Park (Phases 1, 2 & 3)',
+    region: 'Central & Heritage Pune (KP • Prabhat Rd • Kothrud)',
     highlights: [
-      'Luxury Homes Near Rajiv Gandhi Infotech Park',
-      'Executive 3, 4 & 5 BHK Residences for Tech Leaders',
-      '17-Min Drive via Wakad–Hinjewadi Corridor',
-      'High-Yield West Pune Rental & NRI Investment',
+      'Koregaon Park & Boat Club Road-Caliber Privacy',
+      'Prabhat Road, Law College Rd & Model Colony',
+      'Shivajinagar, Deccan, Kothrud & Erandwane',
+      '4 Corner Residences Per Floor • Zero Shared Walls',
     ],
   },
   {
-    region: 'Baner, Balewadi & Aundh Belt',
+    region: 'East Pune IT & Luxury (Kalyani Nagar • Kharadi)',
     highlights: [
-      '3-Min Access to Aundh Junction & Link Road',
-      '11-Min Drive to Balewadi High Street Dining',
-      'Baner–Pashan Link Road Luxury Ecosystem',
-      'Jupiter, Manipal & Premier International Schools',
+      'Kalyani Nagar, Viman Nagar & Sopaan Baug',
+      'Kharadi EON IT Park, Magarpatta & Hadapsar',
+      'High-Yield NRI & Corporate Leadership Housing',
+      '45-Min Drive to Pune International Airport',
     ],
   },
   {
-    region: 'Punawale, Tathawade & Ravet',
+    region: 'PCMC & North Pune (Pimple Saudagar • Ravet)',
     highlights: [
-      'Flagship Ultra-Luxury Upgrade in PCMC West',
-      '3.21-Acre Low-Density Gated Sanctuary',
-      '3-Level Parking + Vehicle-Free Podium',
-      'Direct Mumbai–Pune Expressway Connectivity',
+      'Pimple Saudagar, Pimple Nilakh & Rahatani',
+      'Punawale, Tathawade, Ravet & Kiwale Belt',
+      'Nigdi, Akurdi, Pradhikaran & Chinchwad',
+      'Direct Mumbai–Pune Expressway & BRTS Access',
     ],
   },
   {
-    region: 'Bavdhan, Pashan, Sus & Mahalunge',
+    region: 'South Pune & Metro Corridors',
     highlights: [
-      'Seamless Access Across West Pune Hills & IT Belt',
-      '1,284 to 3,120 Sq.Ft. Pure RERA Carpet Residences',
-      '3, 4 & 5 BHK Sky Duplexes & Crown Penthouses',
+      'NIBM Road, Undri, Wanowrie & Kondhwa',
+      'Sinhagad Road, Bibwewadi & Swargate Hub',
+      'Pune Metro Line 3 (Hinjewadi–Shivajinagar)',
+      'Bhujbal Chowk Pink Line & Purple Line Metro',
+    ],
+  },
+  {
+    region: 'Pune Ultra-Luxury Sky Collection',
+    highlights: [
+      '3 BHK, 4 BHK & 5 BHK Crown Sky Duplexes',
+      '1,284 to 3,120 Sq.Ft. Pure RERA Carpet Area',
       '60+ Resort-Grade Wellness & Clubhouse Amenities',
-    ],
-  },
-  {
-    region: 'West Pune Metro & Transit Hub',
-    highlights: [
-      '5 Mins to Upcoming Wakad / Pink Line Metro',
-      'Pune Metro Line 3 (Hinjewadi–Shivajinagar) Access',
-      'Wakad–Bhosari BRTS & Kasarvadi Rail Link',
       'MahaRERA Approved (PR1260002501760) • Dec 2029',
     ],
   },
