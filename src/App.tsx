@@ -20,6 +20,7 @@ import {
 import {
   AMENITIES,
   CONNECTIVITY,
+  EMBERCREST_WAKAD_KEYWORDS,
   FAQS,
   GALLERY_ITEMS,
   HERO_BANNERS,
@@ -1326,6 +1327,29 @@ export default function App() {
                 </p>
               </div>
             ))}
+          </div>
+
+          <div
+            className="market-card"
+            style={{
+              marginTop: '1.5rem',
+              background: '#ffffff',
+              borderColor: 'rgba(245, 158, 11, 0.35)',
+            }}
+          >
+            <span className="kicker" style={{ fontSize: '0.68rem' }}>
+              Chandrarang The Embercrest • Wakad Project Index
+            </span>
+            <h3 style={{ marginTop: '0.35rem' }}>
+              Complete Project Specifications, Configurations &amp; Wakad Landmarks
+            </h3>
+            <div className="market-tags">
+              {EMBERCREST_WAKAD_KEYWORDS.map((kw) => (
+                <span key={kw} className="market-tag">
+                  {kw}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </section>
