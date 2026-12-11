@@ -1,26 +1,32 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
   ArrowRight,
+  ArrowUp,
   ArrowUpRight,
+  Calculator,
   Calendar,
   CheckCircle2,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Compass,
   Maximize2,
   MapPin,
   Menu,
+  MessageCircle,
   Phone,
   X,
 } from 'lucide-react';
 import {
   AMENITIES,
   CONNECTIVITY,
+  FAQS,
   GALLERY_ITEMS,
   HERO_BANNERS,
   MASTER_PLANS,
   PROJECT_META,
   RESIDENCES,
+  SPECIFICATIONS,
   type AmenityVisualItem,
   type GalleryItem,
   type ResidenceConfig,
@@ -51,8 +57,14 @@ export default function App() {
   const [galleryFilter, setGalleryFilter] = useState<GalleryFilter>('All');
   const [amenityFilter, setAmenityFilter] = useState<AmenityFilter>('All');
 
-  // Lightbox
+  // Lightbox & FAQ
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
+  const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
+
+  // EMI Estimator State
+  const [downPaymentPct, setDownPaymentPct] = useState(20);
+  const [tenureYears, setTenureYears] = useState(20);
+  const [interestRate, setInterestRate] = useState(8.5);
 
   // 3D Tilt state for Hero Stat Card
   const [heroTilt, setHeroTilt] = useState({ rx: 0, ry: 0 });
@@ -76,6 +88,7 @@ export default function App() {
     email: '',
     visitDate: '',
   });
+  const [formError, setFormError] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
@@ -83,6 +96,30 @@ export default function App() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setLightbox(null);
+        setModalOpen(false);
+        setMobileMenuOpen(false);
+      } else if (lightbox && lightbox.items.length > 1) {
+        if (e.key === 'ArrowRight') {
+          setLightbox((prev) =>
+            prev ? { ...prev, index: (prev.index + 1) % prev.items.length } : null
+          );
+        } else if (e.key === 'ArrowLeft') {
+          setLightbox((prev) =>
+            prev
+              ? { ...prev, index: (prev.index - 1 + prev.items.length) % prev.items.length }
+              : null
+          );
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lightbox]);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -109,14 +146,46 @@ export default function App() {
 
   const openModalWithConfig = (configLabel: string) => {
     setSelectedConfig(configLabel);
+    setFormError('');
     setSubmitted(false);
     setModalOpen(true);
   };
 
   const handleInquirySubmit = (e: FormEvent) => {
     e.preventDefault();
+    const digitsOnly = formData.phone.replace(/\D/g, '');
+    if (digitsOnly.length < 10) {
+      setFormError('Please enter a valid 10-digit phone number.');
+      return;
+    }
+    setFormError('');
     setSubmitted(true);
   };
+
+  // EMI Calculation for active residence
+  const totalPriceInr = activeResidence.priceCr * 1_00_00_000;
+  const downPaymentInr = (totalPriceInr * downPaymentPct) / 100;
+  const loanPrincipal = totalPriceInr - downPaymentInr;
+  const monthlyRate = interestRate / 12 / 100;
+  const months = tenureYears * 12;
+  const monthlyEmi =
+    monthlyRate > 0
+      ? (loanPrincipal * monthlyRate * Math.pow(1 + monthlyRate, months)) /
+        (Math.pow(1 + monthlyRate, months) - 1)
+      : loanPrincipal / months;
+
+  const formatInrCompact = (amount: number) => {
+    if (amount >= 1_00_00_000) return `₹ ${(amount / 1_00_00_000).toFixed(2)} Cr`;
+    if (amount >= 1_00_000) return `₹ ${(amount / 1_00_000).toFixed(2)} L`;
+    return `₹ ${Math.round(amount).toLocaleString('en-IN')}`;
+  };
+
+  const whatsappText = encodeURIComponent(
+    `Hello! I am interested in Chandrarang The Embercrest, Wakad (${selectedConfig}).${
+      formData.name ? ` Name: ${formData.name}.` : ''
+    }${formData.phone ? ` Phone: ${formData.phone}.` : ''} Please share the floorplan & cost sheet.`
+  );
+  const whatsappUrl = `https://wa.me/912246184621?text=${whatsappText}`;
 
   return (
     <div>
@@ -549,6 +618,108 @@ export default function App() {
               </tbody>
             </table>
           </div>
+
+          {/* Interactive Investment & EMI Estimator */}
+          <div className="emi-card" data-reveal="up">
+            <div className="emi-controls">
+              <div>
+                <span className="kicker" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}>
+                  <Calculator size={15} /> Flexipay &amp; Home Loan Estimator
+                </span>
+                <h3 className="font-serif" style={{ fontSize: '2.1rem', fontWeight: 700, marginTop: '0.35rem' }}>
+                  Plan Your {activeResidence.label} Investment
+                </h3>
+              </div>
+
+              <div className="emi-slider-row">
+                <div className="emi-slider-head">
+                  <label htmlFor="dp-slider">Down Payment</label>
+                  <span>{downPaymentPct}% ({formatInrCompact(downPaymentInr)})</span>
+                </div>
+                <input
+                  id="dp-slider"
+                  className="emi-slider"
+                  type="range"
+                  min={10}
+                  max={50}
+                  step={5}
+                  value={downPaymentPct}
+                  onChange={(e) => setDownPaymentPct(Number(e.target.value))}
+                />
+              </div>
+
+              <div className="emi-slider-row">
+                <div className="emi-slider-head">
+                  <label htmlFor="tenure-slider">Loan Tenure</label>
+                  <span>{tenureYears} Years</span>
+                </div>
+                <input
+                  id="tenure-slider"
+                  className="emi-slider"
+                  type="range"
+                  min={5}
+                  max={30}
+                  step={1}
+                  value={tenureYears}
+                  onChange={(e) => setTenureYears(Number(e.target.value))}
+                />
+              </div>
+
+              <div className="emi-slider-row">
+                <div className="emi-slider-head">
+                  <label htmlFor="rate-slider">Indicative Interest Rate</label>
+                  <span>{interestRate.toFixed(1)}% p.a.</span>
+                </div>
+                <input
+                  id="rate-slider"
+                  className="emi-slider"
+                  type="range"
+                  min={7.5}
+                  max={11.0}
+                  step={0.1}
+                  value={interestRate}
+                  onChange={(e) => setInterestRate(Number(e.target.value))}
+                />
+              </div>
+            </div>
+
+            <div className="emi-result-box">
+              <div className="spec-label">Estimated Monthly EMI</div>
+              <div className="emi-monthly">{formatInrCompact(monthlyEmi)} / mo</div>
+              <p style={{ fontSize: '0.82rem', color: 'var(--text-muted-dark)' }}>
+                Based on {activeResidence.label} indicative base price of{' '}
+                <strong>₹ {activeResidence.priceCr.toFixed(2)} Cr*</strong>.
+              </p>
+
+              <div className="emi-breakdown">
+                <div>
+                  <div className="spec-label">Loan Amount</div>
+                  <div className="font-serif" style={{ fontSize: '1.35rem', fontWeight: 700 }}>
+                    {formatInrCompact(loanPrincipal)}
+                  </div>
+                </div>
+                <div>
+                  <div className="spec-label">Down Payment</div>
+                  <div className="font-serif" style={{ fontSize: '1.35rem', fontWeight: 700 }}>
+                    {formatInrCompact(downPaymentInr)}
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                className="btn-primary"
+                style={{ width: '100%', justifyContent: 'center', marginTop: '0.5rem' }}
+                onClick={() =>
+                  openModalWithConfig(
+                    `${activeResidence.label} Flexipay Plan (EMI ~${formatInrCompact(monthlyEmi)}/mo)`
+                  )
+                }
+              >
+                Request Official Cost Sheet <ArrowRight size={15} />
+              </button>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -787,6 +958,35 @@ export default function App() {
         </div>
       </section>
 
+      {/* Architectural Specifications */}
+      <section id="specifications" className="specs-section">
+        <div className="container">
+          <p className="kicker">Engineering &amp; Craftsmanship</p>
+          <h2 className="section-heading">
+            Detailed Architectural Specifications.
+          </h2>
+
+          <div className="specs-grid">
+            {SPECIFICATIONS.map((spec, idx) => (
+              <article
+                key={spec.num}
+                className="spec-card"
+                data-reveal="up"
+                data-delay={String((idx % 3) + 1)}
+              >
+                <div className="spec-card-num">{spec.num}</div>
+                <h3 className="spec-card-title">{spec.title}</h3>
+                <ul className="spec-card-list">
+                  {spec.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Wakad Neighborhood, Connectivity & Official Location Map */}
       <section id="neighborhood" className="location-section">
         <div className="container location-grid">
@@ -914,17 +1114,43 @@ export default function App() {
                     Advisor will connect with you shortly regarding{' '}
                     <strong>{selectedConfig}</strong>.
                   </p>
-                  <button
-                    type="button"
-                    className="btn-outline-light"
-                    style={{ alignSelf: 'flex-start', marginTop: '0.5rem' }}
-                    onClick={() => setSubmitted(false)}
-                  >
-                    Submit Another Request
-                  </button>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '0.5rem' }}>
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-primary"
+                      style={{ background: '#16a34a' }}
+                    >
+                      <MessageCircle size={16} /> Connect on WhatsApp
+                    </a>
+                    <button
+                      type="button"
+                      className="btn-outline-dark"
+                      onClick={() => setSubmitted(false)}
+                    >
+                      Submit Another Request
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <form className="form-grid" onSubmit={handleInquirySubmit}>
+                  {formError && (
+                    <div
+                      className="form-field full"
+                      style={{
+                        padding: '0.75rem 1rem',
+                        background: '#fef2f2',
+                        border: '1px solid #fecaca',
+                        borderRadius: '10px',
+                        color: '#b91c1c',
+                        fontSize: '0.85rem',
+                        fontWeight: 600,
+                      }}
+                    >
+                      {formError}
+                    </div>
+                  )}
                   <div className="form-field">
                     <label htmlFor="full-name">Full Name</label>
                     <input
@@ -996,6 +1222,42 @@ export default function App() {
                 </form>
               )}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Buyer FAQs */}
+      <section id="faq" className="faq-section">
+        <div className="container">
+          <p className="kicker">Buyer &amp; Investor Clarity</p>
+          <h2 className="section-heading">Frequently Asked Questions.</h2>
+
+          <div className="faq-list">
+            {FAQS.map((item, idx) => {
+              const isOpen = openFaqIdx === idx;
+              return (
+                <div key={item.q} className={`faq-item ${isOpen ? 'open' : ''}`}>
+                  <button
+                    type="button"
+                    className="faq-trigger"
+                    aria-expanded={isOpen}
+                    onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
+                  >
+                    <span>{item.q}</span>
+                    <ChevronDown
+                      size={20}
+                      style={{
+                        flexShrink: 0,
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                        transition: 'transform 0.3s ease',
+                        color: 'var(--accent-coral)',
+                      }}
+                    />
+                  </button>
+                  {isOpen && <div className="faq-answer">{item.a}</div>}
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -1199,9 +1461,34 @@ export default function App() {
                   Our private advisor will reach out to <strong>{formData.phone}</strong> with the{' '}
                   {selectedConfig} architectural dossier.
                 </p>
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                  style={{ background: '#16a34a', justifyContent: 'center' }}
+                >
+                  <MessageCircle size={16} /> Instant WhatsApp Dossier
+                </a>
               </div>
             ) : (
               <form className="form-grid" onSubmit={handleInquirySubmit}>
+                {formError && (
+                  <div
+                    className="form-field full"
+                    style={{
+                      padding: '0.75rem 1rem',
+                      background: '#fef2f2',
+                      border: '1px solid #fecaca',
+                      borderRadius: '10px',
+                      color: '#b91c1c',
+                      fontSize: '0.85rem',
+                      fontWeight: 600,
+                    }}
+                  >
+                    {formError}
+                  </div>
+                )}
                 <div className="form-field full">
                   <label htmlFor="modal-name">Full Name</label>
                   <input
@@ -1249,6 +1536,29 @@ export default function App() {
           </div>
         </div>
       )}
+      {/* Floating Quick-Action Dock */}
+      <div className="floating-dock" aria-label="Quick actions">
+        {scrolled && (
+          <a href="#top" className="dock-btn top-btn" aria-label="Back to top">
+            <ArrowUp size={18} />
+          </a>
+        )}
+        <a
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="dock-btn whatsapp"
+        >
+          <MessageCircle size={16} /> WhatsApp
+        </a>
+        <button
+          type="button"
+          className="dock-btn primary"
+          onClick={() => openModalWithConfig('Private Lounge Walkthrough')}
+        >
+          <Calendar size={16} /> Book Visit
+        </button>
+      </div>
     </div>
   );
 }

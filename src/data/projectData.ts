@@ -6,6 +6,7 @@ export interface ResidenceConfig {
   tagline: string;
   carpetArea: string;
   priceGuide: string;
+  priceCr: number;
   floorDensity: string;
   orientation: string;
   image: string;
@@ -68,6 +69,7 @@ export const RESIDENCES: ResidenceConfig[] = [
       'Designed for natural light and cross-ventilation, featuring a generous living-dining expanse opening onto a private deck.',
     carpetArea: '1,284 – 1,392 Sq.Ft.',
     priceGuide: '₹ 1.91 – 2.05 Cr* Onwards',
+    priceCr: 1.91,
     floorDensity: '4 Corner Homes / Floor',
     orientation: 'East / West Vastu Aligned',
     image: '/official/gallery/g1.webp',
@@ -88,6 +90,7 @@ export const RESIDENCES: ResidenceConfig[] = [
       'Expansive proportions crafted for multi-generational grace, pairing a grand formal salon with a serene master wing.',
     carpetArea: '1,851 Sq.Ft.',
     priceGuide: '₹ 2.77 Cr* Onwards',
+    priceCr: 2.77,
     floorDensity: '4 Corner Homes / Floor',
     orientation: 'Dual-Aspect Skyline Views',
     image: '/official/gallery/g2.webp',
@@ -108,6 +111,7 @@ export const RESIDENCES: ResidenceConfig[] = [
       'Two-level vertical living with distinct entertaining and private bedroom tiers, offering villa-like privacy high above Wakad.',
     carpetArea: '1,862 Sq.Ft.',
     priceGuide: '₹ 3.63 Cr* Onwards',
+    priceCr: 3.63,
     floorDensity: 'Limited Sky Collection',
     orientation: 'Elevated Horizon Aspect',
     image: '/official/gallery/g4.webp',
@@ -128,6 +132,7 @@ export const RESIDENCES: ResidenceConfig[] = [
       'Architectural duplexes spanning 2,048 to 2,920 sq.ft. of carpet area—crafted for discerning families seeking grandeur at altitude.',
     carpetArea: '2,048 – 2,920 Sq.Ft.',
     priceGuide: '₹ 3.99 – 5.69 Cr* Onwards',
+    priceCr: 3.99,
     floorDensity: 'Ultra-Private Upper Tiers',
     orientation: 'Panoramic Corner Aspect',
     image: '/official/gallery/g5.webp',
@@ -148,6 +153,7 @@ export const RESIDENCES: ResidenceConfig[] = [
       'The pinnacle of Chandrarang Embercrest—3,120 sq.ft. of uninterrupted luxury crowning the 30-storey skyline of Wakad.',
     carpetArea: '3,120 Sq.Ft.',
     priceGuide: '₹ 5.89 Cr* Onwards',
+    priceCr: 5.89,
     floorDensity: 'Limited Crown Edition',
     orientation: '270° Skyline Vista',
     image: '/official/gallery/g7.webp',
@@ -287,4 +293,99 @@ export const CONNECTIVITY = [
   { place: 'Balewadi High Street', category: 'Fine Dining & Nightlife', time: '11 Mins' },
   { place: 'Jupiter & Manipal Hospital', category: 'Multi-Specialty Healthcare', time: '13 Mins' },
   { place: 'Hinjewadi IT Park', category: 'Global Tech Corridor', time: '17 Mins' },
+];
+
+export interface SpecificationCategory {
+  num: string;
+  title: string;
+  points: string[];
+}
+
+export const SPECIFICATIONS: SpecificationCategory[] = [
+  {
+    num: '01',
+    title: 'Structure & Elevation',
+    points: [
+      'Earthquake-resistant RCC framed G+30 high-rise structure',
+      '3-level dedicated parking + vehicle-free landscaped podium',
+      'Weather-shield exterior textured acrylic paint with bronze fins',
+    ],
+  },
+  {
+    num: '02',
+    title: 'Flooring & Finishes',
+    points: [
+      'Large-format Italian marble-finish vitrified tiles in living & dining',
+      'Warm laminated wooden flooring in master bedroom suite',
+      'Anti-skid vitrified tiles on cantilevered sky decks & wet areas',
+    ],
+  },
+  {
+    num: '03',
+    title: 'Windows & Acoustic Doors',
+    points: [
+      'Floor-to-ceiling anodized aluminium sliding windows with Low-E glass',
+      '8-ft designer main entrance door with biometric smart lock',
+      'Laminated flush internal doors with brushed brass hardware',
+    ],
+  },
+  {
+    num: '04',
+    title: 'Kitchen & Utility',
+    points: [
+      'Modular-ready kitchen platform with quartz / granite counter',
+      'Separate dry balcony / utility wash area with plumbing & power',
+      'Piped gas & water purifier electrical provisions',
+    ],
+  },
+  {
+    num: '05',
+    title: 'Bath & Wellness Suites',
+    points: [
+      'Imported sanitaryware & single-lever diverters (Kohler / Grohe eq.)',
+      'Glass shower partition in master bathroom with false ceiling',
+      'Solar water heating supply in master bath + exhaust provision',
+    ],
+  },
+  {
+    num: '06',
+    title: 'Smart Security & EV',
+    points: [
+      '3-tier security with ANPR boom barriers & video door phones',
+      'High-speed passenger & stretcher elevators with DG backup',
+      'EV charging provisions at designated parking bays',
+    ],
+  },
+];
+
+export interface FaqItem {
+  q: string;
+  a: string;
+}
+
+export const FAQS: FaqItem[] = [
+  {
+    q: 'What is the MahaRERA Registration Number for Chandrarang The Embercrest?',
+    a: 'Chandrarang The Embercrest is registered under MahaRERA with Registration No. PR1260002501760. You can verify all project disclosures directly on maharera.maharashtra.gov.in or scan the QR code in the footer.',
+  },
+  {
+    q: 'What makes Embercrest’s floorplate different from other projects in Wakad?',
+    a: 'The project spans 3.21 acres with 3 iconic G+30 towers and places only 4 corner residences per floor. There are zero shared walls between apartments, ensuring 3-sided daylight, cross-ventilation, and complete privacy.',
+  },
+  {
+    q: 'What configurations and carpet areas are available?',
+    a: 'Embercrest offers 3 BHK (1,284 – 1,392 sq.ft.), 4 BHK (1,851 sq.ft.), 3 BHK Duplex (1,862 sq.ft.), 4 BHK Duplex (2,048 – 2,920 sq.ft.), and 5 BHK Crown Duplex (3,120 sq.ft.) residences starting from ₹ 1.91 Cr* onwards.',
+  },
+  {
+    q: 'When is the target possession date?',
+    a: 'The target possession timeline as per project schedule is December 2029, backed by Chandrarang Group’s 30+ year delivery track record across 4.5M+ sq.ft. in Pune.',
+  },
+  {
+    q: 'How is connectivity to Hinjewadi IT Park and the Metro?',
+    a: 'Located at Kaspate Wasti in Wakad Central, Embercrest is 2 mins from Wakad Chowk, 3 mins from Aundh Junction, 5 mins from the upcoming Pink Line Metro Station & Phoenix Mall of the Millennium, and 17 mins from Hinjewadi IT Park.',
+  },
+  {
+    q: 'Are Flexipay plans and bank home loans available?',
+    a: 'Yes, Flexipay payment plans, spot-booking early-buy benefits, and pre-approved home loan tie-ups with leading nationalized and private banks are available through our Private Concierge Desk.',
+  },
 ];
