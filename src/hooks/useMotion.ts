@@ -30,11 +30,25 @@ export function useScrollProgress(): number {
   return progress;
 }
 
-/** Observes [data-reveal] elements and adds .is-visible once they enter the viewport. */
+/** Observes [data-reveal] elements and adds .is-visible reliably without leaving elements hidden. */
 export function useScrollReveal(deps: unknown[] = []) {
   useEffect(() => {
     const elements = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
     if (!elements.length) return;
+
+    const revealIfInView = (el: HTMLElement) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= window.innerHeight + 80) {
+        el.classList.add('is-visible');
+        return true;
+      }
+      return false;
+    };
+
+    if (typeof IntersectionObserver === 'undefined') {
+      elements.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -45,42 +59,64 @@ export function useScrollReveal(deps: unknown[] = []) {
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.01, rootMargin: '80px 0px 80px 0px' }
     );
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    elements.forEach((el) => {
+      if (!revealIfInView(el)) {
+        observer.observe(el);
+      }
+    });
+
+    // Safety fallback so fast scrolling or tall sections never remain invisible
+    const fallbackTimer = window.setTimeout(() => {
+      elements.forEach((el) => {
+        if (!el.classList.contains('is-visible') && el.getBoundingClientRect().top <= window.innerHeight + 400) {
+          el.classList.add('is-visible');
+        }
+      });
+    }, 1000);
+
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(fallbackTimer);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
 }
 
 /** Animates a numeric value from 0 to target when the element enters the viewport. */
-export function useCountUp(target: number, decimals = 0, durationMs = 1300) {
+export function useCountUp(target: number, decimals = 0, durationMs = 1100) {
   const ref = useRef<HTMLDivElement | null>(null);
-  const [value, setValue] = useState(0);
+  const [value, setValue] = useState(target);
   const startedRef = useRef(false);
 
   useEffect(() => {
     const node = ref.current;
-    if (!node) return;
+    if (!node || typeof IntersectionObserver === 'undefined') return;
+
+    const startAnim = () => {
+      if (startedRef.current) return;
+      startedRef.current = true;
+      setValue(0);
+      const start = performance.now();
+      const tick = (now: number) => {
+        const t = Math.min(1, (now - start) / durationMs);
+        const eased = t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
+        setValue(Number((target * eased).toFixed(decimals)));
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
 
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries[0]?.isIntersecting && !startedRef.current) {
-          startedRef.current = true;
-          const start = performance.now();
-          const tick = (now: number) => {
-            const t = Math.min(1, (now - start) / durationMs);
-            // Ease out expo
-            const eased = t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
-            setValue(Number((target * eased).toFixed(decimals)));
-            if (t < 1) requestAnimationFrame(tick);
-          };
-          requestAnimationFrame(tick);
+        if (entries[0]?.isIntersecting) {
+          startAnim();
           observer.disconnect();
         }
       },
-      { threshold: 0.35 }
+      { threshold: 0.05 }
     );
 
     observer.observe(node);

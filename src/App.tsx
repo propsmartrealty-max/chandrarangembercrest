@@ -299,14 +299,24 @@ export default function App() {
         )}
       </header>
 
-      {/* Hero Section with Original Official Banners */}
+      {/* Hero Section with Original Official Banners (Smooth Crossfade) */}
       <section id="top" className="hero">
         <div className="hero-media">
-          <img
-            key={HERO_BANNERS[heroIndex].src}
-            src={HERO_BANNERS[heroIndex].src}
-            alt={HERO_BANNERS[heroIndex].alt}
-          />
+          {HERO_BANNERS.map((banner, idx) => (
+            <img
+              key={banner.src}
+              src={banner.src}
+              alt={banner.alt}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+              style={{
+                position: 'absolute',
+                inset: 0,
+                opacity: idx === heroIndex ? 1 : 0,
+                transition: 'opacity 1.1s ease-in-out',
+              }}
+            />
+          ))}
         </div>
         <div className="hero-scrim" />
 
