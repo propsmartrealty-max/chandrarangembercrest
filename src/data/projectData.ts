@@ -389,3 +389,33 @@ export const FAQS: FaqItem[] = [
     a: 'Yes, Flexipay payment plans, spot-booking early-buy benefits, and pre-approved home loan tie-ups with leading nationalized and private banks are available through our Private Concierge Desk.',
   },
 ];
+
+export const MARKET_CORRIDORS = [
+  {
+    region: 'Wakad Central & Kaspate Wasti',
+    highlights: [
+      '3 BHK & 4 BHK Ultra-Luxury Flats in Wakad',
+      'G+30 High-Rise Towers on 3.21 Acres',
+      '4 Corner Residences Per Floor (Zero Shared Walls)',
+      'Near Phoenix Mall of the Millennium & Datta Mandir Road',
+    ],
+  },
+  {
+    region: 'West Pune Growth Corridor',
+    highlights: [
+      'Hinjewadi IT Park (Phase 1, 2 & 3) Luxury Homes',
+      'Baner, Balewadi High Street & Aundh Connectivity',
+      'Upcoming Pink Line Metro (Bhujbal Chowk / Wakad)',
+      'Mumbai–Pune Expressway & PCMC Arterial Access',
+    ],
+  },
+  {
+    region: 'Pune Ultra-Luxury Residences',
+    highlights: [
+      '3, 4 & 5 BHK Sky Duplexes & Penthouse Suites',
+      '1,284 to 3,120 Sq.Ft. Pure RERA Carpet Area',
+      '60+ Podium & Clubhouse Lifestyle Amenities',
+      'MahaRERA Approved (PR1260002501760) • Dec 2029',
+    ],
+  },
+];

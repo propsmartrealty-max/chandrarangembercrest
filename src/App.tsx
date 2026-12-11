@@ -23,6 +23,7 @@ import {
   FAQS,
   GALLERY_ITEMS,
   HERO_BANNERS,
+  MARKET_CORRIDORS,
   MASTER_PLANS,
   PROJECT_META,
   RESIDENCES,
@@ -1258,6 +1259,42 @@ export default function App() {
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Wakad, West Pune & Pune Luxury Real Estate Market */}
+      <section id="pune-luxury-market" className="market-section">
+        <div className="container">
+          <p className="kicker">West Pune &amp; Pune Luxury Real Estate</p>
+          <h2 className="section-heading">
+            The Benchmark for Ultra-Luxury Homes in Wakad &amp; West Pune.
+          </h2>
+          <p style={{ color: 'var(--text-muted-dark)', maxWidth: '68ch', fontSize: '0.96rem' }}>
+            Positioned at the intersection of Wakad Central, Hinjewadi IT Park, Baner, Balewadi
+            High Street, and Aundh, Chandrarang The Embercrest is engineered for discerning
+            homebuyers and NRI investors seeking low-density 3 BHK, 4 BHK, and 5 BHK sky
+            residences in Pune.
+          </p>
+
+          <div className="market-grid">
+            {MARKET_CORRIDORS.map((corridor, idx) => (
+              <div
+                key={corridor.region}
+                className="market-card"
+                data-reveal="up"
+                data-delay={String(idx + 1)}
+              >
+                <h3>{corridor.region}</h3>
+                <div className="market-tags">
+                  {corridor.highlights.map((tag) => (
+                    <span key={tag} className="market-tag">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
