@@ -1,4 +1,4 @@
-# Chandrarang The Embercrest, Wakad - Search Engine Crawler Policy
+# Chandrarang The Embercrest, Wakad - Enterprise Crawler Whitelist
 # Canonical Host: https://chandrarangembercrest.in
 
 User-agent: Googlebot
@@ -10,17 +10,33 @@ Allow: /
 User-agent: Googlebot-Mobile
 Allow: /
 
+User-agent: Google-InspectionTool
+Allow: /
+
 User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
 Allow: /
 
 User-agent: Mediapartners-Google
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
 User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
 Allow: /
 
 User-agent: *
 Allow: /
 
+Sitemap: https://chandrarangembercrest.in/sitemap-index.xml
 Sitemap: https://chandrarangembercrest.in/sitemap.xml
 Sitemap: https://chandrarangembercrest.in/image-sitemap.xml
