@@ -208,7 +208,7 @@ export default function App() {
       formData.name ? ` Name: ${formData.name}.` : ''
     }${formData.phone ? ` Phone: ${formData.phone}.` : ''} Please share the floorplan & cost sheet.`
   );
-  const whatsappUrl = `https://wa.me/912246184621?text=${whatsappText}`;
+  const whatsappUrl = `https://wa.me/917744009295?text=${whatsappText}`;
 
   return (
     <div>
@@ -1119,7 +1119,12 @@ export default function App() {
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                   <Phone size={18} color="#c69c57" />
-                  <span>Private Concierge Desk • Daily 10:00 AM – 7:30 PM</span>
+                  <a
+                    href="tel:+917744009295"
+                    style={{ color: '#0f172a', fontWeight: 700, textDecoration: 'none' }}
+                  >
+                    +91 77440 09295 • Private Concierge Desk (10:00 AM – 7:30 PM)
+                  </a>
                 </div>
               </div>
             </div>
@@ -1659,6 +1664,14 @@ export default function App() {
             <ArrowUp size={18} />
           </a>
         )}
+        <a
+          href="tel:+917744009295"
+          className="dock-btn"
+          style={{ background: '#0f172a' }}
+          aria-label="Call +91 77440 09295"
+        >
+          <Phone size={16} /> 77440 09295
+        </a>
         <a
           href={whatsappUrl}
           target="_blank"

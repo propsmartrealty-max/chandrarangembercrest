@@ -393,8 +393,10 @@ function renderPage(p) {
       </table>
       <h2>Frequently Asked Questions</h2>
       ${p.faqs.map((f) => `<div class="faq-box"><strong>${f.q}</strong><p>${f.a}</p></div>`).join('\n      ')}
-      <div style="margin-top:2rem">
+      <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:.85rem">
         <a class="btn" href="${p.ctaHash}">${p.ctaLabel}</a>
+        <a class="btn" style="background:#0f172a" href="tel:+917744009295">Call +91 77440 09295</a>
+        <a class="btn" style="background:#16a34a" href="https://wa.me/917744009295?text=Hello!%20Interested%20in%20Chandrarang%20The%20Embercrest%20Wakad" target="_blank" rel="noopener noreferrer">WhatsApp Concierge</a>
       </div>
       <nav class="links" aria-label="Explore Chandrarang Embercrest">
         <a href="/">Home</a>
