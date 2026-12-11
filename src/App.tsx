@@ -23,6 +23,7 @@ import {
   FAQS,
   GALLERY_ITEMS,
   HERO_BANNERS,
+  LUXURY_INTELLIGENCE,
   MARKET_CORRIDORS,
   MASTER_PLANS,
   PROJECT_META,
@@ -1295,7 +1296,7 @@ export default function App() {
                 key={corridor.region}
                 className="market-card"
                 data-reveal="up"
-                data-delay={String(idx + 1)}
+                data-delay={String((idx % 3) + 1)}
               >
                 <h3>{corridor.region}</h3>
                 <div className="market-tags">
@@ -1305,6 +1306,24 @@ export default function App() {
                     </span>
                   ))}
                 </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="market-grid" style={{ marginTop: '1.5rem' }}>
+            {LUXURY_INTELLIGENCE.map((item) => (
+              <div
+                key={item.label}
+                className="market-card"
+                style={{ background: '#fff7e8', borderColor: 'rgba(234, 88, 12, 0.32)' }}
+              >
+                <span className="kicker" style={{ fontSize: '0.66rem' }}>
+                  Pune Luxury Benchmark
+                </span>
+                <h3 style={{ marginTop: '0.35rem' }}>{item.label}</h3>
+                <p style={{ fontSize: '0.88rem', color: 'var(--text-muted-dark)', lineHeight: 1.7 }}>
+                  {item.detail}
+                </p>
               </div>
             ))}
           </div>

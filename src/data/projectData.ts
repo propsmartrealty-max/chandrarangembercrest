@@ -446,3 +446,21 @@ export const MARKET_CORRIDORS = [
     ],
   },
 ];
+
+export const LUXURY_INTELLIGENCE = [
+  {
+    label: 'HNI & CXO Grade Architecture',
+    detail:
+      'G+30 high-rise towers with 4 corner homes per floor, zero shared walls, private entrance foyers, and cantilevered sunset sky decks—matching the privacy of Koregaon Park and Boat Club Road.',
+  },
+  {
+    label: 'NRI & Capital Appreciation Hub',
+    detail:
+      'Positioned in Wakad Central alongside Hinjewadi IT Park (Phases 1–3), Baner, Balewadi High Street, Aundh, and Pune Metro Line 3 for strong rental yields and long-term capital growth.',
+  },
+  {
+    label: 'Bespoke Carpet & Sky Duplexes',
+    detail:
+      'Pure RERA carpet areas from 1,284 sq.ft. (3 BHK) and 1,851 sq.ft. (4 BHK) up to 3,120 sq.ft. (5 BHK Crown Sky Duplexes) starting ₹ 1.91 Cr* to ₹ 5.89 Cr* onwards.',
+  },
+];
