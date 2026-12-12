@@ -466,7 +466,7 @@ export const LUXURY_INTELLIGENCE = [
   {
     label: 'Comparing Pune Luxury Townships & Enclaves',
     detail:
-      'For buyers comparing Wakad Central’s 4-homes-per-floor G+30 towers at Chandrarang The Embercrest against Baner, Balewadi, Aundh, Pimple Nilakh, Pimple Saudagar, Hinjewadi, Wakad Central / Mula Riverside developments (including Krisala West Pune projects), or North-East Pune townships like Pride World City, Embercrest delivers unmatched 1,284–1,851+ sq.ft. 3 & 4 BHK carpet efficiency with zero shared walls.',
+      'For buyers comparing Wakad Central’s 4-homes-per-floor G+30 towers at Chandrarang The Embercrest against Baner, Balewadi, Aundh, Pimple Nilakh, Pimple Saudagar, Hinjewadi, Wakad Central / Mula Riverside developments, or North-East Pune townships like Pride World City, Chandrarang Embercrest delivers unmatched 1,284–1,851+ sq.ft. 3 & 4 BHK carpet efficiency with zero shared walls.',
   },
 ];
 
