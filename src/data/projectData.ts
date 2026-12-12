@@ -471,14 +471,14 @@ export const LUXURY_INTELLIGENCE = [
 ];
 
 export const EMBERCREST_WAKAD_KEYWORDS = [
+  'Luxury Homes & Ultra-Luxury Flats in Wakad, Pune',
   'Chandrarang Embercrest Wakad Price (₹ 1.91 Cr* – ₹ 5.89 Cr*)',
-  'Chandrarang The Embercrest Floor Plans & Master Layout',
-  '3 BHK (1,284–1,392 Sq.Ft.) & 3 BHK Duplex (1,862 Sq.Ft.)',
-  '4 BHK (1,851 Sq.Ft.) & 4 BHK Duplex (2,048–2,920 Sq.Ft.)',
-  '5 BHK Crown Sky Duplex (3,120 Sq.Ft.) in Wakad',
-  'Kaspate Wasti • Datta Mandir Road • Wakad Central',
-  '3 G+30 Towers • 3.21 Acres • 4 Homes Per Floor',
+  '3 BHK (1,284–1,392 Sq.Ft.) & 3 BHK Duplex (1,862 Sq.Ft.) in Wakad',
+  '4 BHK (1,851 Sq.Ft.) & 4 BHK Duplex (2,048–2,920 Sq.Ft.) in Wakad',
+  '5 BHK Crown Sky Duplex & Penthouse Suites (3,120 Sq.Ft.) in Wakad',
+  'Kaspate Wasti • Datta Mandir Road • Kapate Waghmare Rd, Wakad',
+  '3 G+30 High-Rise Towers • 3.21 Acres • Only 4 Homes Per Floor',
   '60+ Podium & Clubhouse Amenities • Possession Dec 2029',
-  'MahaRERA PR1260002501760 • Official Brochure & Cost Sheet',
-  'Near Bhujbal Chowk Metro, Wakad Chowk & Phoenix Mall',
+  'MahaRERA PR1260002501760 • Official Brochure, Floor Plans & Cost Sheet',
+  'Near Wakad Chowk, Bhujbal Chowk Metro, Bhumkar Chowk & Phoenix Mall',
 ];

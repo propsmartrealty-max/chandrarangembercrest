@@ -6,6 +6,42 @@ const BASE_URL = 'https://chandrarangembercrest.in';
 
 const PAGES = [
   {
+    slug: 'wakad-luxury-homes',
+    title: 'Luxury Homes in Wakad, Pune | Chandrarang The Embercrest | 3, 4 & 5 BHK Residences',
+    description:
+      'Discover Wakad’s most exclusive luxury homes at Chandrarang The Embercrest, Kaspate Wasti, Wakad Central. 3 G+30 towers on 3.21 acres, 4 corner homes per floor, 60+ amenities. Starting ₹ 1.91 Cr*. MahaRERA: PR1260002501760.',
+    keywords:
+      'luxury homes in Wakad, luxury flats in Wakad Pune, ultra luxury apartments Wakad, best luxury project in Wakad, Kaspate Wasti Wakad, Datta Mandir Road Wakad, Wakad Central residences',
+    h1: 'Luxury Homes in Wakad, Pune — Chandrarang The Embercrest',
+    kicker: 'Wakad Central’s Crown Landmark • 3.21 Acres • G+30 Towers',
+    image: '/official/banners/deskban1.webp',
+    ctaHash: '/#residences',
+    ctaLabel: 'Explore All Wakad Luxury Homes & Pricing',
+    highlights: [
+      '3 BHK, 4 BHK & 5 BHK Crown Sky Duplexes (1,284 – 3,120 Sq.Ft. Carpet)',
+      'Only 4 Corner Residences Per Floor • Zero Shared Walls',
+      '60+ Resort Amenities: Clubhouse, Pool, Mini Theatre & Biophilic Podium',
+      '2 Mins Wakad Chowk • 5 Mins Bhujbal Chowk Metro & Phoenix Mall',
+    ],
+    body: 'Chandrarang The Embercrest redefines luxury homes in Wakad, Pune—combining 3.21 acres of vehicle-free podium living, three 30-storey towers, and king-size 3, 4 & 5 BHK residences engineered for privacy and long-term value.',
+    specs: [
+      ['Configurations', '3 BHK, 3 BHK Duplex, 4 BHK, 4 BHK Duplex & 5 BHK Crown Duplex'],
+      ['Price Range', '₹ 1.91 Cr* to ₹ 5.89 Cr* Onwards'],
+      ['Location', 'Kapate, Waghmare Rd, Kaspate Wasti, Wakad, Pune 411057'],
+      ['MahaRERA & Possession', 'PR1260002501760 • Target Possession Dec 2029'],
+    ],
+    faqs: [
+      {
+        q: 'Why is Chandrarang The Embercrest considered one of the most luxurious homes in Wakad?',
+        a: 'It offers 3.21 acres of low-density G+30 vertical living with only 4 corner residences per floor, zero shared walls, pure carpet areas up to 3,120 sq.ft., and 60+ resort-grade amenities.',
+      },
+      {
+        q: 'What is the starting price for luxury homes at Chandrarang Embercrest, Wakad?',
+        a: '3 BHK luxury homes start at ₹ 1.91 Cr* onwards, 4 BHK residences at ₹ 2.77 Cr* onwards, and 5 BHK Crown Duplexes at ₹ 5.89 Cr* onwards.',
+      },
+    ],
+  },
+  {
     slug: '3-bhk-luxury-flats-wakad',
     title: 'Chandrarang Embercrest 3 BHK Luxury Flats in Wakad | 1,284–1,392 Sq.Ft. | ₹ 1.91 Cr*',
     description:
