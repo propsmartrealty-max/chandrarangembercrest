@@ -463,6 +463,11 @@ export const LUXURY_INTELLIGENCE = [
     detail:
       'Pure RERA carpet areas from 1,284 sq.ft. (3 BHK) and 1,851 sq.ft. (4 BHK) up to 3,120 sq.ft. (5 BHK Crown Sky Duplexes) starting ₹ 1.91 Cr* to ₹ 5.89 Cr* onwards.',
   },
+  {
+    label: 'Comparing Pune Luxury Townships & Enclaves',
+    detail:
+      'For buyers comparing Wakad Central’s 4-homes-per-floor G+30 towers at Chandrarang The Embercrest against Koregaon Park, Boat Club Road, Kharadi, or large North-East Pune townships like Charholi / Pride World City, Embercrest delivers immediate IT-corridor proximity with ultra-low-density privacy.',
+  },
 ];
 
 export const EMBERCREST_WAKAD_KEYWORDS = [
