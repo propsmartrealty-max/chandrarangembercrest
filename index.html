@@ -414,5 +414,20 @@
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token":"b8249992c8f24c5190543543ded35126"}'
     ></script>
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                { "not": { "href_matches": "/api/*" } }
+              ]
+            },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>
