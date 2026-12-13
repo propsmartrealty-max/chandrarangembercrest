@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import {
   AMENITIES,
+  BLOG_ARTICLES,
   CONNECTIVITY,
   EMBERCREST_WAKAD_KEYWORDS,
   FAQS,
@@ -1400,6 +1401,44 @@ export default function App() {
       </section>
 
       {/* Architectural Footer with Official MahaRERA QR */}
+      {/* Wakad & West Pune Editorial Blogs & Guides */}
+      <section id="insights" className="blogs-section">
+        <div className="container">
+          <p className="kicker">Wakad &amp; West Pune Editorial Insights</p>
+          <h2 className="section-heading">
+            In-Depth Guides on Chandrarang The Embercrest.
+          </h2>
+          <p style={{ color: 'var(--text-muted-dark)', maxWidth: '64ch', fontSize: '0.96rem' }}>
+            Explore research-backed guides on floor plans, carpet efficiency, Kaspate Wasti
+            connectivity, MahaRERA disclosures, and West Pune luxury investment.
+          </p>
+
+          <div className="blogs-grid">
+            {BLOG_ARTICLES.map((post, idx) => (
+              <a
+                key={post.slug}
+                href={`/blog/${post.slug}/`}
+                className="blog-card"
+                data-reveal="up"
+                data-delay={String((idx % 3) + 1)}
+              >
+                <div className="blog-card-img">
+                  <img src={post.image} alt={post.title} loading="lazy" />
+                </div>
+                <div className="blog-card-body">
+                  <div className="blog-card-meta">
+                    <span>{post.category}</span>
+                    <span>{post.readTime}</span>
+                  </div>
+                  <h3 className="blog-card-title">{post.title}</h3>
+                  <p className="blog-card-excerpt">{post.excerpt}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       </main>
       <footer className="footer">
         <div className="container">

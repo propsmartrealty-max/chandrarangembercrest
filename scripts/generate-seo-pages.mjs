@@ -668,8 +668,213 @@ for (const page of PAGES) {
   fs.writeFileSync(path.join(dir, 'index.html'), renderPage(page), 'utf-8');
 }
 
-// 2. Regenerate dist/sitemap.xml & public/sitemap.xml with all programmatic URLs
-const urls = ['/', ...PAGES.map((p) => `/${p.slug}/`)];
+// 2. Generate 6 programmatic Blog / Editorial Guide pages into dist/blog/<slug>/index.html
+const BLOGS = [
+  {
+    slug: 'chandrarang-embercrest-wakad-complete-buyer-guide',
+    category: 'Buyer Guide',
+    title: 'Chandrarang The Embercrest, Wakad: Complete 2026–2029 Luxury Buyer’s Guide',
+    description:
+      'Complete buyer guide for Chandrarang The Embercrest at Kaspate Wasti, Wakad: 3.21 acres, 3 G+30 towers, 4 corner homes/floor, 3/4/5 BHK pricing (₹1.91 Cr*–₹5.89 Cr*), and MahaRERA PR1260002501760.',
+    image: '/official/banners/deskban1.webp',
+    sections: [
+      {
+        heading: '1. Project Scale, Land Parcel & Low-Density Design',
+        text: 'Spread across 3.21 acres in Kaspate Wasti, Wakad Central, Chandrarang The Embercrest introduces 3 sculptural G+30 high-rise towers. Unlike dense mid-segment clusters, every typical floorplate houses only 4 corner residences—eliminating shared walls and ensuring three-sided natural light and cross-ventilation.',
+      },
+      {
+        heading: '2. Configurations, Carpet Areas & Indicative Pricing',
+        text: 'Buyers can choose from 3 BHK Palatial Residences (1,284–1,392 sq.ft. from ₹ 1.91 Cr*), 4 BHK Signature Residences (1,851 sq.ft. from ₹ 2.77 Cr*), 3 BHK Sky Duplexes (1,862 sq.ft. from ₹ 3.63 Cr*), 4 BHK Sky Duplexes (2,048–2,920 sq.ft. from ₹ 3.99 Cr*), and 5 BHK Crown Duplexes (3,120 sq.ft. from ₹ 5.89 Cr*).',
+      },
+      {
+        heading: '3. MahaRERA Verification & Possession Timeline',
+        text: 'Registered under MahaRERA PR1260002501760 with target possession in December 2029, the project is developed by Chandrarang Group (est. 1992, 4.5M+ sq.ft. delivered across Pune).',
+      },
+    ],
+  },
+  {
+    slug: '3-bhk-vs-4-bhk-vs-5-bhk-duplex-embercrest-wakad',
+    category: 'Floorplan Strategy',
+    title: '3 BHK vs 4 BHK vs 5 BHK Crown Duplex at Chandrarang Embercrest, Wakad',
+    description:
+      'Compare 3 BHK (1,284–1,392 sq.ft.), 4 BHK (1,851 sq.ft.), and 5 BHK Crown Duplex (3,120 sq.ft.) layouts, room dimensions, and pricing at Chandrarang The Embercrest, Wakad.',
+    image: '/official/gallery/g2.webp',
+    sections: [
+      {
+        heading: '1. The 3 BHK Palatial Suite (1,284 – 1,392 Sq.Ft.)',
+        text: 'Featuring a 23\'0" × 12\'0" living-dining salon opening onto a cantilevered sky deck and a 12\'0" × 13\'11" master bedroom, the 3 BHK is ideal for nuclear and growing IT-leadership families seeking zero-shared-wall corner privacy.',
+      },
+      {
+        heading: '2. The 4 BHK Signature Residence (1,851 Sq.Ft.)',
+        text: 'Designed for multi-generational households, the 4 BHK expands the living-dining to 24\'7" × 13\'1" and pairs a 16\'2" × 9\'0" kitchen+store with a dedicated walk-in wardrobe and dual balconies.',
+      },
+      {
+        heading: '3. The 5 BHK Crown Sky Duplex (3,120 Sq.Ft.)',
+        text: 'Spanning two connected sky levels atop the 30-storey towers, the 5 BHK Crown Duplex separates formal entertaining from private family suites with 270-degree skyline vistas.',
+      },
+    ],
+  },
+  {
+    slug: 'why-kaspate-wasti-wakad-central-west-pune-real-estate',
+    category: 'Micro-Market',
+    title: 'Why Kaspate Wasti, Wakad Central Leads West Pune Luxury Real Estate',
+    description:
+      'Why Kaspate Wasti in Wakad Central is West Pune’s premier luxury address—2 mins to Wakad Chowk, 5 mins to Bhujbal Chowk Metro & Phoenix Mall, 17 mins to Hinjewadi IT Park.',
+    image: '/official/floorplans/locationmap.webp',
+    sections: [
+      {
+        heading: '1. Centrality Between Hinjewadi, Baner & Aundh',
+        text: 'Kaspate Wasti sits at the exact nexus of West Pune’s highest-demand neighborhoods: 2 minutes from Wakad Chowk, 3 minutes from Aundh Junction, 11 minutes from Balewadi High Street, and 17 minutes from Hinjewadi Rajiv Gandhi Infotech Park.',
+      },
+      {
+        heading: '2. Social & Retail Infrastructure',
+        text: 'Families enjoy 5-to-13 minute access to Phoenix Mall of the Millennium, Walnut School, EuroSchool, Indira College, and Jupiter & Manipal Multi-Specialty Hospitals.',
+      },
+    ],
+  },
+  {
+    slug: 'low-density-4-homes-per-floor-architecture-pune',
+    category: 'Architecture',
+    title: '4 Corner Homes Per Floor: Why Low-Density High-Rise Living Matters in Pune',
+    description:
+      'Explore why 4 apartments per floor with zero shared walls and a vehicle-free podium at Chandrarang The Embercrest, Wakad delivers superior daylight, acoustics, and resale value.',
+    image: '/official/floorplans/masterplan.webp',
+    sections: [
+      {
+        heading: '1. Zero Shared Walls & Three-Sided Ventilation',
+        text: 'Most high-rise towers pack 6 to 10 units per floor along dark internal corridors. By restricting each tower floor to 4 corner homes, Chandrarang The Embercrest ensures natural cross-breezes and acoustic serenity.',
+      },
+      {
+        heading: '2. Vehicle-Free Podium & 3-Level Covered Parking',
+        text: 'Routing all cars to 3 dedicated parking levels keeps the entire landscaped podium safe for morning walks, children’s play, and senior citizens.',
+      },
+    ],
+  },
+  {
+    slug: 'hinjewadi-baner-wakad-metro-corridor-appreciation',
+    category: 'Investment & NRI',
+    title: 'Hinjewadi IT Park, Baner & Pink Line Metro: Wakad Capital Appreciation Outlook',
+    description:
+      'How Pune Metro Line 3, Bhujbal Chowk Pink Line Metro, and Hinjewadi IT Park drive rental yields and appreciation for luxury homes at Chandrarang Embercrest, Wakad.',
+    image: '/official/gallery/g7.webp',
+    sections: [
+      {
+        heading: '1. Dual-Metro Catalyst in Wakad Central',
+        text: 'With the upcoming Bhujbal Chowk / Wakad Metro Station (Pink Line) and Pune Metro Line 3 (Hinjewadi–Shivajinagar) just 5 minutes away, transit-oriented luxury housing in Wakad Central commands sustained buyer demand.',
+      },
+      {
+        heading: '2. CXO & NRI Rental Scarcity',
+        text: 'Large-format 3, 4 & 5 BHK apartments in gated Wakad communities remain in short supply relative to senior tech leadership demand from Hinjewadi, Baner, and Balewadi.',
+      },
+    ],
+  },
+  {
+    slug: 'maharera-pr1260002501760-chandrarang-group-checklist',
+    category: 'RERA & Legacy',
+    title: 'MahaRERA PR1260002501760 & Chandrarang Group (Est. 1992) Verification Guide',
+    description:
+      'How to verify Chandrarang The Embercrest MahaRERA PR1260002501760, Dec 2029 possession schedule, and Chandrarang Group’s 4.5M+ sq.ft. Pune legacy.',
+    image: '/official/amenities/clubhouse.webp',
+    sections: [
+      {
+        heading: '1. Three Decades of Pune Real Estate Delivery',
+        text: 'Founded in 1992, Chandrarang Group has delivered over 4.5 million sq.ft. of residential and commercial landmarks across Pune with a strong focus on structural quality and transparent documentation.',
+      },
+      {
+        heading: '2. Verifying MahaRERA PR1260002501760',
+        text: 'Buyers can verify project registration PR1260002501760 directly on maharera.maharashtra.gov.in or contact our Private Concierge Desk at +91 77440 09295.',
+      },
+    ],
+  },
+];
+
+function renderBlog(b) {
+  const canonical = `${BASE_URL}/blog/${b.slug}/`;
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: b.title,
+    description: b.description,
+    image: `${BASE_URL}${b.image}`,
+    datePublished: '2026-12-13',
+    dateModified: '2026-12-13',
+    inLanguage: 'en-IN',
+    author: { '@type': 'Organization', name: 'Chandrarang Group' },
+    publisher: { '@type': 'Organization', name: 'Chandrarang Group' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  };
+  return `<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Chandrarang Group" />
+    <link rel="icon" type="image/svg+xml" href="/official/logo/logo.svg" />
+    <link rel="canonical" href="${canonical}" />
+    <link rel="alternate" hreflang="en-IN" href="${canonical}" />
+    <link rel="alternate" hreflang="x-default" href="${canonical}" />
+    <title>${b.title}</title>
+    <meta name="description" content="${b.description}" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="${canonical}" />
+    <meta property="og:title" content="${b.title}" />
+    <meta property="og:description" content="${b.description}" />
+    <meta property="og:image" content="${BASE_URL}${b.image}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
+    <style>
+      *{box-sizing:border-box;margin:0;padding:0}
+      body{font-family:'Plus Jakarta Sans',sans-serif;background:#fffdf9;color:#0f172a;line-height:1.75}
+      .wrap{width:min(920px,92vw);margin:0 auto;padding:2.5rem 0 4rem}
+      .nav{display:flex;justify-content:space-between;align-items:center;padding:.85rem 1.5rem;background:#fff;border:1px solid rgba(245,158,11,.35);border-radius:999px;margin-bottom:2.5rem;box-shadow:0 10px 28px -8px rgba(15,23,42,.12)}
+      .nav img{height:38px}
+      .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.65rem;border-radius:999px;background:linear-gradient(135deg,#f59e0b,#ea580c);color:#fff;text-decoration:none;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+      .kicker{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#ea580c;margin-bottom:.75rem}
+      h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.08;margin-bottom:1.25rem}
+      h2{font-family:'Cormorant Garamond',serif;font-size:1.75rem;margin:2rem 0 .65rem;color:#0f172a}
+      p{color:#475569;font-size:1rem;margin-bottom:1rem}
+      .hero-img{width:100%;max-height:420px;object-fit:cover;border-radius:18px;border:2px solid rgba(245,158,11,.3);margin:1.5rem 0 2rem}
+      .links{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(245,158,11,.25);display:flex;flex-wrap:wrap;gap:.65rem}
+      .links a{font-size:.8rem;color:#0f172a;text-decoration:none;padding:.45rem .9rem;border-radius:999px;background:#fff;border:1px solid rgba(245,158,11,.3)}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="nav">
+        <a href="/"><img src="/official/logo/logo.svg" alt="Chandrarang The Embercrest Wakad" /></a>
+        <a class="btn" href="/#insights">All Guides</a>
+      </header>
+      <p class="kicker">${b.category} • Chandrarang The Embercrest, Wakad</p>
+      <h1>${b.title}</h1>
+      <p>${b.description}</p>
+      <img class="hero-img" src="${b.image}" alt="${b.title}" />
+      ${b.sections.map((s) => `<section><h2>${s.heading}</h2><p>${s.text}</p></section>`).join('\n      ')}
+      <div style="margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.85rem">
+        <a class="btn" href="/#private-viewing">Book Private Viewing</a>
+        <a class="btn" style="background:#0f172a" href="tel:+917744009295">Call +91 77440 09295</a>
+        <a class="btn" style="background:#16a34a" href="https://wa.me/917744009295?text=Hello!%20Interested%20in%20Chandrarang%20The%20Embercrest%20Wakad" target="_blank" rel="noopener noreferrer">WhatsApp Enquiry</a>
+      </div>
+      <nav class="links" aria-label="More Embercrest Guides">
+        <a href="/">Home</a>
+        ${BLOGS.map((other) => `<a href="/blog/${other.slug}/">${other.category}: ${other.slug.replace(/-/g, ' ').slice(0, 32)}...</a>`).join('\n        ')}
+      </nav>
+    </main>
+  </body>
+</html>
+`;
+}
+
+for (const b of BLOGS) {
+  const dir = path.join(DIST_DIR, 'blog', b.slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), renderBlog(b), 'utf-8');
+}
+
+// 3. Regenerate dist/sitemap.xml & public/sitemap.xml with all programmatic URLs + blogs
+const urls = ['/', ...PAGES.map((p) => `/${p.slug}/`), ...BLOGS.map((b) => `/blog/${b.slug}/`)];
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"

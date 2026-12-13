@@ -482,3 +482,76 @@ export const EMBERCREST_WAKAD_KEYWORDS = [
   'MahaRERA PR1260002501760 • Official Brochure, Floor Plans & Cost Sheet',
   'Near Wakad Chowk, Bhujbal Chowk Metro, Bhumkar Chowk & Phoenix Mall',
 ];
+
+export interface BlogArticle {
+  slug: string;
+  category: string;
+  readTime: string;
+  date: string;
+  title: string;
+  excerpt: string;
+  image: string;
+}
+
+export const BLOG_ARTICLES: BlogArticle[] = [
+  {
+    slug: 'chandrarang-embercrest-wakad-complete-buyer-guide',
+    category: 'Buyer Guide',
+    readTime: '6 Min Read',
+    date: '2026-12-13',
+    title: 'Chandrarang The Embercrest, Wakad: Complete 2026–2029 Luxury Buyer’s Guide',
+    excerpt:
+      'Everything homebuyers need to know about the 3.21-acre estate, 3 G+30 towers, pure RERA carpet areas (1,284–3,120 sq.ft.), pricing, and MahaRERA PR1260002501760.',
+    image: '/official/banners/deskban1.webp',
+  },
+  {
+    slug: '3-bhk-vs-4-bhk-vs-5-bhk-duplex-embercrest-wakad',
+    category: 'Floorplan Strategy',
+    readTime: '5 Min Read',
+    date: '2026-12-13',
+    title: '3 BHK vs 4 BHK vs 5 BHK Crown Duplex at Chandrarang Embercrest',
+    excerpt:
+      'A room-by-room spatial comparison of living salons, master suites, cantilevered sky decks, and Flexipay pricing from ₹ 1.91 Cr* to ₹ 5.89 Cr*.',
+    image: '/official/gallery/g2.webp',
+  },
+  {
+    slug: 'why-kaspate-wasti-wakad-central-west-pune-real-estate',
+    category: 'Micro-Market',
+    readTime: '5 Min Read',
+    date: '2026-12-13',
+    title: 'Why Kaspate Wasti, Wakad Central Leads West Pune Luxury Real Estate',
+    excerpt:
+      'How Wakad Central connects Hinjewadi IT Park, Baner, Balewadi High Street, Aundh, and Phoenix Mall of the Millennium within minutes.',
+    image: '/official/floorplans/locationmap.webp',
+  },
+  {
+    slug: 'low-density-4-homes-per-floor-architecture-pune',
+    category: 'Architecture',
+    readTime: '4 Min Read',
+    date: '2026-12-13',
+    title: '4 Corner Homes Per Floor: Why Low-Density High-Rise Living Matters',
+    excerpt:
+      'Understanding zero-shared-wall engineering, 3-sided daylight, acoustic privacy, and vehicle-free podium planning across 30 storeys.',
+    image: '/official/floorplans/masterplan.webp',
+  },
+  {
+    slug: 'hinjewadi-baner-wakad-metro-corridor-appreciation',
+    category: 'Investment & NRI',
+    readTime: '5 Min Read',
+    date: '2026-12-13',
+    title: 'Hinjewadi IT Park, Baner & Pink Line Metro: Wakad Appreciation Outlook',
+    excerpt:
+      'Why CXO families and NRI investors target Wakad Central high-rises for corporate rental yields and long-term capital growth.',
+    image: '/official/gallery/g7.webp',
+  },
+  {
+    slug: 'maharera-pr1260002501760-chandrarang-group-checklist',
+    category: 'RERA & Legacy',
+    readTime: '4 Min Read',
+    date: '2026-12-13',
+    title: 'MahaRERA PR1260002501760 & Chandrarang Group (Est. 1992) Verification',
+    excerpt:
+      'Reviewing Chandrarang Group’s 4.5M+ sq.ft. Pune delivery track record, Dec 2029 possession schedule, and RERA transparency.',
+    image: '/official/amenities/clubhouse.webp',
+  },
+];
