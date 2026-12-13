@@ -650,6 +650,7 @@ function renderPage(p) {
         <a class="btn" href="${p.ctaHash}">${p.ctaLabel}</a>
         <a class="btn" style="background:#0f172a" href="tel:+917744009295">Call +91 77440 09295</a>
         <a class="btn" style="background:#16a34a" href="https://wa.me/917744009295?text=Hello!%20Interested%20in%20Chandrarang%20The%20Embercrest%20Wakad" target="_blank" rel="noopener noreferrer">WhatsApp Concierge</a>
+        <a class="btn" style="background:#b45309" href="mailto:propsmartrealty@gmail.com?subject=Chandrarang%20Embercrest%20Wakad%20Enquiry">Email Enquiry</a>
       </div>
       <nav class="links" aria-label="Explore Chandrarang Embercrest">
         <a href="/">Home</a>
@@ -856,6 +857,7 @@ function renderBlog(b) {
         <a class="btn" href="/#private-viewing">Book Private Viewing</a>
         <a class="btn" style="background:#0f172a" href="tel:+917744009295">Call +91 77440 09295</a>
         <a class="btn" style="background:#16a34a" href="https://wa.me/917744009295?text=Hello!%20Interested%20in%20Chandrarang%20The%20Embercrest%20Wakad" target="_blank" rel="noopener noreferrer">WhatsApp Enquiry</a>
+        <a class="btn" style="background:#b45309" href="mailto:propsmartrealty@gmail.com?subject=Chandrarang%20Embercrest%20Wakad%20Enquiry">Email Enquiry</a>
       </div>
       <nav class="links" aria-label="More Embercrest Guides">
         <a href="/">Home</a>

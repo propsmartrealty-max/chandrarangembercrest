@@ -20,6 +20,9 @@ interface LeadPayload {
   source?: string;
 }
 
+const ENQUIRY_EMAIL = 'propsmartrealty@gmail.com';
+const ENQUIRY_WHATSAPP = '917744009295';
+
 export const onRequestPost = async (context: { request: Request; env: Env }) => {
   try {
     const body = (await context.request.json()) as LeadPayload;
@@ -48,7 +51,12 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     }
 
     return new Response(
-      JSON.stringify({ ok: true, id: leadId }),
+      JSON.stringify({
+        ok: true,
+        id: leadId,
+        recipientEmail: ENQUIRY_EMAIL,
+        whatsapp: ENQUIRY_WHATSAPP,
+      }),
       {
         status: 201,
         headers: {

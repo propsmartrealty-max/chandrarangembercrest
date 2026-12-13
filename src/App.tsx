@@ -10,6 +10,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Compass,
+  Mail,
   Maximize2,
   MapPin,
   Menu,
@@ -164,6 +165,17 @@ export default function App() {
     }${formData.visitDate ? ` Preferred Visit Date: ${formData.visitDate}.` : ''} Please share the floorplan & cost sheet.`
   );
   const whatsappUrl = `https://wa.me/917744009295?text=${whatsappText}`;
+  const mailtoSubject = encodeURIComponent(
+    `Chandrarang The Embercrest Wakad Enquiry — ${selectedConfig}`
+  );
+  const mailtoBody = encodeURIComponent(
+    `Hello Chandrarang Embercrest Concierge,\n\nI would like to enquire about: ${selectedConfig}\nName: ${
+      formData.name || 'N/A'
+    }\nPhone: ${formData.phone || 'N/A'}\nEmail: ${formData.email || 'N/A'}\nPreferred Visit Date: ${
+      formData.visitDate || 'Flexible'
+    }\n\nPlease share the floorplan, brochure, and cost sheet.`
+  );
+  const mailtoUrl = `mailto:propsmartrealty@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
 
   const handleInquirySubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -1142,7 +1154,16 @@ export default function App() {
                     href="tel:+917744009295"
                     style={{ color: '#0f172a', fontWeight: 700, textDecoration: 'none' }}
                   >
-                    +91 77440 09295 • Private Concierge Desk (10:00 AM – 7:30 PM)
+                    +91 77440 09295 • Call / WhatsApp Concierge (10:00 AM – 7:30 PM)
+                  </a>
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                  <Mail size={18} color="#c69c57" />
+                  <a
+                    href="mailto:propsmartrealty@gmail.com"
+                    style={{ color: '#0f172a', fontWeight: 700, textDecoration: 'none' }}
+                  >
+                    propsmartrealty@gmail.com • Email Enquiries
                   </a>
                 </div>
               </div>
@@ -1179,7 +1200,10 @@ export default function App() {
                       className="btn-primary"
                       style={{ background: '#16a34a' }}
                     >
-                      <MessageCircle size={16} /> Connect on WhatsApp
+                      <MessageCircle size={16} /> WhatsApp Enquiry
+                    </a>
+                    <a href={mailtoUrl} className="btn-outline-dark">
+                      <Mail size={16} /> Email propsmartrealty@gmail.com
                     </a>
                     <button
                       type="button"
@@ -1646,6 +1670,13 @@ export default function App() {
                   style={{ background: '#16a34a', justifyContent: 'center' }}
                 >
                   <MessageCircle size={16} /> Instant WhatsApp Dossier
+                </a>
+                <a
+                  href={mailtoUrl}
+                  className="btn-outline-dark"
+                  style={{ justifyContent: 'center' }}
+                >
+                  <Mail size={16} /> Email propsmartrealty@gmail.com
                 </a>
               </div>
             ) : (
