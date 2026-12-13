@@ -939,7 +939,14 @@ export default function App() {
                   })
                 }
               >
-                <img src={item.src} alt={item.title} loading="lazy" />
+                <img
+                  src={item.src}
+                  alt={item.title}
+                  width={640}
+                  height={480}
+                  loading="lazy"
+                  decoding="async"
+                />
                 <div className="gallery-tile-overlay">
                   <span className="kicker kicker-light" style={{ fontSize: '0.62rem' }}>
                     {item.category}
@@ -1018,7 +1025,14 @@ export default function App() {
                 }
               >
                 <div className="amenity-visual-img">
-                  <img src={amenity.image} alt={amenity.title} loading="lazy" />
+                  <img
+                    src={amenity.image}
+                    alt={amenity.title}
+                    width={640}
+                    height={360}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
                 <div className="amenity-visual-body">
                   <span className="kicker" style={{ fontSize: '0.64rem' }}>
