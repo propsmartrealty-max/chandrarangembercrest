@@ -243,6 +243,8 @@ export default function App() {
               src="/official/logo/logo.svg"
               alt="The Embercrest by Chandrarang"
               className="brand-logo-img"
+              width={134}
+              height={38}
             />
           </a>
 
@@ -347,8 +349,11 @@ export default function App() {
               key={banner.src}
               src={banner.src}
               alt={banner.alt}
+              width={1920}
+              height={1080}
               loading={idx === 0 ? 'eager' : 'lazy'}
-              decoding="async"
+              fetchPriority={idx === 0 ? 'high' : 'low'}
+              decoding={idx === 0 ? 'sync' : 'async'}
               style={{
                 position: 'absolute',
                 inset: 0,
@@ -544,6 +549,10 @@ export default function App() {
                     : activeResidence.floorplanImage
                 }
                 alt={activeResidence.title}
+                width={800}
+                height={520}
+                loading="lazy"
+                decoding="async"
                 style={{
                   objectFit: residenceViewMode === 'floorplan' ? 'contain' : 'cover',
                   background: residenceViewMode === 'floorplan' ? '#faf8f4' : 'transparent',
@@ -863,6 +872,10 @@ export default function App() {
                   className="stage-swap"
                   src={activePlan.src}
                   alt={activePlan.title}
+                  width={900}
+                  height={560}
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span className="zoom-pill">
                   <Maximize2 size={14} /> Click to Zoom
@@ -1108,6 +1121,10 @@ export default function App() {
               <img
                 src="/official/floorplans/locationmap.webp"
                 alt="Chandrarang Embercrest Wakad Official Location Map"
+                width={720}
+                height={540}
+                loading="lazy"
+                decoding="async"
                 style={{ width: '100%', height: 'auto' }}
               />
               <span className="zoom-pill">
@@ -1469,7 +1486,13 @@ export default function App() {
           <div className="footer-top" style={{ alignItems: 'center' }}>
             <div>
               <a href="#top" className="footer-logo-badge" aria-label="Back to top">
-                <img src="/official/logo/logo.svg" alt="The Embercrest by Chandrarang" />
+                <img
+                  src="/official/logo/logo.svg"
+                  alt="The Embercrest by Chandrarang"
+                  width={134}
+                  height={40}
+                  loading="lazy"
+                />
               </a>
               <div className="brand-sub" style={{ color: '#fbbf24' }}>{PROJECT_META.developer} • Wakad, Pune</div>
               <p style={{ marginTop: '0.75rem', fontSize: '0.82rem', maxWidth: '48ch' }}>
@@ -1481,6 +1504,9 @@ export default function App() {
               <img
                 src={PROJECT_META.reraQr}
                 alt={`MahaRERA QR Code ${PROJECT_META.rera}`}
+                width={74}
+                height={74}
+                loading="lazy"
                 style={{
                   width: '74px',
                   height: '74px',

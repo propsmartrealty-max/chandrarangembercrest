@@ -6,9 +6,9 @@
   --bg-card-dark: #ffffff;
   --accent-gold: #f59e0b;
   --accent-gold-soft: #fbbf24;
-  --accent-bronze: #d97706;
-  --accent-coral: #ea580c;
-  --accent-gradient: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  --accent-bronze: #b45309;
+  --accent-coral: #c2410c;
+  --accent-gradient: linear-gradient(135deg, #b45309 0%, #c2410c 100%);
   --text-dark: #0f172a;
   --text-muted-dark: #475569;
   --text-light: #0f172a;
@@ -1320,28 +1320,22 @@ textarea {
   left: 150%;
 }
 
-/* Hero Staggered Masked Entrance */
+/* Hero Immediate First-Paint Entrance (LCP-safe, no opacity: 0 block) */
 @keyframes heroMaskUp {
   0% {
-    opacity: 0;
-    transform: translateY(38px);
-    clip-path: inset(0 0 100% 0);
+    transform: translateY(14px);
   }
   100% {
-    opacity: 1;
     transform: translateY(0);
-    clip-path: inset(0 0 0% 0);
   }
 }
 
 @keyframes heroFadeRise {
   0% {
-    opacity: 0;
-    transform: translateY(24px) scale(0.98);
+    transform: translateY(10px);
   }
   100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateY(0);
   }
 }
 

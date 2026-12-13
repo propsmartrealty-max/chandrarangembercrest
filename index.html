@@ -9,7 +9,7 @@
     <link rel="apple-touch-icon" href="/official/logo/logo.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#f59e0b" />
-    <link rel="preload" as="image" href="/official/banners/deskban1.webp" />
+    <link rel="preload" as="image" href="/official/banners/deskban1.webp" fetchpriority="high" />
     <link rel="canonical" href="https://chandrarangembercrest.in/" />
     <link rel="alternate" hreflang="en-IN" href="https://chandrarangembercrest.in/" />
     <link rel="alternate" hreflang="x-default" href="https://chandrarangembercrest.in/" />
@@ -65,9 +65,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
