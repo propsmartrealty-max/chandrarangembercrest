@@ -324,6 +324,8 @@ export default function App() {
         )}
       </header>
 
+      {/* Main Semantic Content */}
+      <main id="main-content">
       {/* Hero Section with Original Official Banners (Smooth Crossfade) */}
       <section id="top" className="hero">
         <div className="hero-media">
@@ -1398,6 +1400,7 @@ export default function App() {
       </section>
 
       {/* Architectural Footer with Official MahaRERA QR */}
+      </main>
       <footer className="footer">
         <div className="container">
           <div className="footer-top" style={{ alignItems: 'center' }}>

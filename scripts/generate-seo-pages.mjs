@@ -560,10 +560,11 @@ function renderPage(p) {
   };
 
   return `<!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Chandrarang Group" />
     <link rel="icon" type="image/svg+xml" href="/official/logo/logo.svg" />
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en-IN" href="${canonical}" />
@@ -680,7 +681,7 @@ ${urls
     <loc>${BASE_URL}${u}</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="${BASE_URL}${u}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${u}" />
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>${idx === 0 ? '1.0' : '0.9'}</priority>
   </url>`
