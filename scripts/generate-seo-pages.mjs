@@ -569,11 +569,17 @@ function renderPage(p) {
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en-IN" href="${canonical}" />
     <link rel="alternate" hreflang="x-default" href="${canonical}" />
+    <link rel="alternate" type="text/markdown" title="LLMs Knowledge Summary" href="https://chandrarangembercrest.in/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="LLMs Full Knowledge Base" href="https://chandrarangembercrest.in/llms-full.txt" />
+    <link rel="alternate" type="application/rss+xml" title="Chandrarang The Embercrest, Central Wakad — RSS Feed" href="https://chandrarangembercrest.in/feed.xml" />
+    <link rel="alternate" type="application/feed+json" title="Chandrarang The Embercrest, Central Wakad — JSON Feed" href="https://chandrarangembercrest.in/feed.json" />
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="https://chandrarangembercrest.in/sitemap-index.xml" />
     <title>${p.title}</title>
     <meta name="description" content="${p.description}" />
     <meta name="keywords" content="${p.keywords}" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="geo.region" content="IN-MH" />
     <meta name="geo.placename" content="Wakad, Pune, Maharashtra" />
     <meta property="og:type" content="website" />
@@ -814,9 +820,16 @@ function renderBlog(b) {
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en-IN" href="${canonical}" />
     <link rel="alternate" hreflang="x-default" href="${canonical}" />
+    <link rel="alternate" type="text/markdown" title="LLMs Knowledge Summary" href="https://chandrarangembercrest.in/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="LLMs Full Knowledge Base" href="https://chandrarangembercrest.in/llms-full.txt" />
+    <link rel="alternate" type="application/rss+xml" title="Chandrarang The Embercrest, Central Wakad — RSS Feed" href="https://chandrarangembercrest.in/feed.xml" />
+    <link rel="alternate" type="application/feed+json" title="Chandrarang The Embercrest, Central Wakad — JSON Feed" href="https://chandrarangembercrest.in/feed.json" />
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="https://chandrarangembercrest.in/sitemap-index.xml" />
     <title>${b.title}</title>
     <meta name="description" content="${b.description}" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="${canonical}" />
     <meta property="og:title" content="${b.title}" />
@@ -900,4 +913,108 @@ ${urls
 fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf-8');
 
-console.log(`Generated ${PAGES.length} hardened programmatic SEO pages and updated sitemap.xml (${urls.length} URLs).`);
+// 4. Generate synced RSS 2.0 (feed.xml) and JSON Feed 1.1 (feed.json) for Google, ChatGPT & AI fetchers
+const escapeXml = (str) =>
+  String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+
+const feedItems = [
+  {
+    id: `${BASE_URL}/`,
+    url: `${BASE_URL}/`,
+    title: 'Chandrarang The Embercrest, Central Wakad | 3, 4 & 5 BHK Ultra-Luxury Residences',
+    summary:
+      'MahaRERA PR1260002501760. Flagship 3.21-acre ultra-luxury residential landmark in Central Wakad, Pune. 3 BHK (1,284-1,392 sq.ft. from Rs 1.91 Cr*), 4 BHK (1,851 sq.ft. from Rs 2.77 Cr*), and 5 BHK Crown Duplexes (3,120 sq.ft. from Rs 5.89 Cr*). Only 4 corner homes per floor. Call/WhatsApp +91 77440 09295.',
+    image: `${BASE_URL}/official/banners/deskban1.webp`,
+    category: 'Central Wakad Luxury Residences',
+    datePublished: '2026-12-15T00:00:00+05:30',
+  },
+  ...PAGES.map((p) => ({
+    id: `${BASE_URL}/${p.slug}/`,
+    url: `${BASE_URL}/${p.slug}/`,
+    title: p.title,
+    summary: p.description,
+    image: `${BASE_URL}${p.image}`,
+    category: p.kicker,
+    datePublished: '2026-12-15T00:00:00+05:30',
+  })),
+  ...BLOGS.map((b) => ({
+    id: `${BASE_URL}/blog/${b.slug}/`,
+    url: `${BASE_URL}/blog/${b.slug}/`,
+    title: b.title,
+    summary: b.description,
+    image: `${BASE_URL}${b.image}`,
+    category: b.category,
+    datePublished: '2026-12-15T00:00:00+05:30',
+  })),
+];
+
+const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Chandrarang The Embercrest, Central Wakad — Official Updates &amp; Residences Feed</title>
+    <link>${BASE_URL}/</link>
+    <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Official RSS feed for Chandrarang The Embercrest in Central Wakad, Pune (MahaRERA: PR1260002501760). 3, 4 &amp; 5 BHK luxury residences, floor plans, pricing, West Pune market intelligence, and architectural guides.</description>
+    <language>en-IN</language>
+    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0530</lastBuildDate>
+    <managingEditor>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</managingEditor>
+    <webMaster>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</webMaster>
+${feedItems
+  .map(
+    (item) => `    <item>
+      <title>${escapeXml(item.title)}</title>
+      <link>${escapeXml(item.url)}</link>
+      <guid isPermaLink="true">${escapeXml(item.id)}</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0530</pubDate>
+      <category>${escapeXml(item.category)}</category>
+      <description>${escapeXml(item.summary)}</description>
+      <media:content url="${escapeXml(item.image)}" medium="image" />
+    </item>`
+  )
+  .join('\n')}
+  </channel>
+</rss>
+`;
+
+const jsonFeed = {
+  version: 'https://jsonfeed.org/version/1.1',
+  title: 'Chandrarang The Embercrest, Central Wakad — Official JSON Feed',
+  home_page_url: `${BASE_URL}/`,
+  feed_url: `${BASE_URL}/feed.json`,
+  description:
+    'Official JSON Feed for Chandrarang The Embercrest, Central Wakad, Pune (MahaRERA: PR1260002501760). Covers 3, 4 & 5 BHK residences, pricing, floor plans, connectivity, and West Pune luxury real estate intelligence.',
+  language: 'en-IN',
+  icon: `${BASE_URL}/official/logo/icon-512.png`,
+  favicon: `${BASE_URL}/official/logo/icon-192.png`,
+  authors: [
+    {
+      name: 'Chandrarang Group',
+      url: `${BASE_URL}/`,
+    },
+  ],
+  items: feedItems.map((item) => ({
+    id: item.id,
+    url: item.url,
+    title: item.title,
+    summary: item.summary,
+    content_text: item.summary,
+    image: item.image,
+    date_published: item.datePublished,
+    tags: [item.category, 'Chandrarang The Embercrest', 'Central Wakad', 'Pune Luxury Real Estate'],
+  })),
+};
+
+const jsonFeedStr = JSON.stringify(jsonFeed, null, 2) + '\n';
+fs.writeFileSync(path.join(DIST_DIR, 'feed.xml'), rssXml, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.xml'), rssXml, 'utf-8');
+fs.writeFileSync(path.join(DIST_DIR, 'feed.json'), jsonFeedStr, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.json'), jsonFeedStr, 'utf-8');
+
+console.log(
+  `Generated ${PAGES.length} hardened programmatic SEO pages, updated sitemap.xml, feed.xml, and feed.json (${urls.length} URLs).`
+);
