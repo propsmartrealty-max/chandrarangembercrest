@@ -545,6 +545,150 @@ const PAGES = [
       },
     ],
   },
+  {
+    slug: 'wakad-vs-baner-vs-balewadi-luxury-flats',
+    title: 'Wakad vs Baner vs Balewadi Luxury Flats | Why Chandrarang The Embercrest Leads West Pune',
+    description:
+      'Compare 3 BHK and 4 BHK luxury flats across Central Wakad, Baner, Balewadi High Street, Aundh, and Hinjewadi. See why Chandrarang The Embercrest (1,284–3,120 sq.ft., 4 homes/floor) delivers superior value.',
+    keywords:
+      'Wakad vs Baner luxury flats, Wakad vs Balewadi 4 BHK apartments, best luxury project in West Pune, large 3 BHK Baner Wakad Hinjewadi Aundh, Chandrarang Embercrest comparison',
+    h1: 'Wakad vs Baner vs Balewadi — West Pune Luxury Residences Comparison',
+    kicker: 'West Pune Buyer Comparison • Carpet Area, Density & Metro ROI',
+    image: '/official/banners/deskban2.webp',
+    ctaHash: '/#pune-luxury-market',
+    ctaLabel: 'View Full West Pune Benchmark Table',
+    highlights: [
+      'Larger Pure Carpet: 1,284–1,392 Sq.Ft. (3 BHK) & 1,851 Sq.Ft. (4 BHK) vs typical 1,050–1,550 Sq.Ft.',
+      'True Low-Density: Only 4 Corner Homes/Floor vs 6–12 flats/floor in high-density clusters',
+      'Lower Entry Ticket: ₹ 1.91 Cr* onwards in Central Wakad vs ₹ 2.35–3.60 Cr* in Baner/Balewadi',
+      'Dual IT & Lifestyle Access: 5 Mins Bhujbal Chowk Metro, 11 Mins Balewadi, 17 Mins Hinjewadi',
+    ],
+    body: 'Homebuyers evaluating 3 BHK and 4 BHK luxury apartments across Baner, Balewadi High Street, Aundh, Pimple Nilakh, Pimple Saudagar, and Hinjewadi consistently choose Chandrarang The Embercrest in Central Wakad for its 4-homes-per-floor privacy, pure RERA carpet efficiency, and direct Pune Metro Line 3 connectivity.',
+    specs: [
+      ['3 BHK Carpet Advantage', '1,284 – 1,392 Sq.Ft. (₹ 1.91 – 2.05 Cr* Onwards)'],
+      ['4 BHK Carpet Advantage', '1,851 Sq.Ft. Pure Carpet (₹ 2.77 Cr* Onwards)'],
+      ['Floorplate Density', 'Only 4 Corner Homes Per Floor • Zero Shared Walls'],
+      ['MahaRERA & Possession', 'PR1260002501760 • Dec 2029 Target Possession'],
+    ],
+    faqs: [
+      {
+        q: 'Is Central Wakad better than Baner or Balewadi for 3 & 4 BHK luxury flats?',
+        a: 'Central Wakad at Kaspate Wasti offers larger pure RERA carpet areas (1,284–1,851 sq.ft.), 4-homes-per-floor privacy, 5-minute access to Bhujbal Chowk Metro and Phoenix Mall, and 15–25% better value per sq.ft. than Baner or Balewadi.',
+      },
+      {
+        q: 'How close is Chandrarang The Embercrest to Balewadi High Street and Baner?',
+        a: 'Balewadi High Street is 11 minutes away and Aundh Junction is 3 minutes away, giving residents effortless Baner–Balewadi lifestyle access without arterial congestion.',
+      },
+    ],
+  },
+  {
+    slug: 'flats-near-phoenix-mall-bhujbal-chowk-metro-wakad',
+    title: 'Luxury Flats Near Phoenix Mall & Bhujbal Chowk Metro Wakad | Chandrarang Embercrest',
+    description:
+      'Explore 3, 4 & 5 BHK luxury flats just 5 minutes from Phoenix Mall of the Millennium and Bhujbal Chowk Metro Station in Kaspate Wasti, Central Wakad. MahaRERA: PR1260002501760.',
+    keywords:
+      'flats near Phoenix Mall of the Millennium Wakad, luxury apartments near Bhujbal Chowk Metro, Pune Metro Line 3 flats Wakad, Kaspate Wasti Datta Mandir Road luxury homes',
+    h1: 'Luxury Flats Near Phoenix Mall & Bhujbal Chowk Metro, Wakad',
+    kicker: '5-Minute Transit & Retail Walkability • Central Wakad',
+    image: '/official/floorplans/locationmap.webp',
+    ctaHash: '/#neighborhood',
+    ctaLabel: 'Inspect Connectivity Matrix & Site Map',
+    highlights: [
+      '2 Mins to Wakad Chowk • 3 Mins to Aundh Junction • 5 Mins to Bhujbal Chowk Metro',
+      '5–10 Mins to Phoenix Mall of the Millennium, Wakad',
+      '5 Mins to Walnut School & EuroSchool • 13 Mins to Jupiter & Manipal Hospital',
+      '6 Mins to Mumbai–Pune Expressway • 17 Mins to Hinjewadi IT Park',
+    ],
+    body: 'Chandrarang The Embercrest places your family within a 5-to-10-minute radius of West Pune’s marquee retail landmark—Phoenix Mall of the Millennium—and the upcoming Bhujbal Chowk / Pink Line & Pune Metro Line 3 transit network.',
+    specs: [
+      ['Retail & Cinema', 'Phoenix Mall of the Millennium (5–10 Mins) • Balewadi High Street (11 Mins)'],
+      ['Metro Transit', 'Bhujbal Chowk Metro (5 Mins) • Pune Metro Line 3 Corridor'],
+      ['Healthcare & Schools', 'Jupiter Hospital, Manipal Hospital, Walnut School & EuroSchool'],
+      ['Site Address', 'Kapate, Waghmare Rd, Kaspate Wasti, Wakad, Pune 411057'],
+    ],
+    faqs: [
+      {
+        q: 'How far is Phoenix Mall of the Millennium from Chandrarang The Embercrest?',
+        a: 'Phoenix Mall of the Millennium is 5 to 10 minutes from Chandrarang The Embercrest via Kaspate Wasti and Wakad Chowk.',
+      },
+      {
+        q: 'Which Pune Metro stations are closest to Chandrarang The Embercrest?',
+        a: 'The upcoming Wakad / Bhujbal Chowk Metro Station (Pink Line) and Pune Metro Line 3 corridor are within 5 minutes of the project.',
+      },
+    ],
+  },
+  {
+    slug: '4-homes-per-floor-zero-shared-wall-wakad',
+    title: '4 Homes Per Floor & Zero Shared Walls in Wakad | Chandrarang The Embercrest',
+    description:
+      'Discover true low-density luxury living in Central Wakad: 3 G+30 towers on 3.21 acres with only 4 corner residences per floor, zero shared walls, and private entrance foyers.',
+    keywords:
+      '4 homes per floor Wakad, zero shared wall apartments Pune, low density luxury flats Wakad, corner residences G+30 towers Wakad, private foyer apartments Pune',
+    h1: '4 Corner Homes Per Floor & Zero Shared Walls — Wakad Central',
+    kicker: 'Acoustic Privacy • 3-Sided Daylight • 3.21-Acre Podium',
+    image: '/official/floorplans/masterplan.webp',
+    ctaHash: '/#architecture',
+    ctaLabel: 'Explore Architectural & Floorplate Specs',
+    highlights: [
+      'Only 4 Corner Residences Per Floor Across 3 G+30 Towers',
+      'Zero Shared Walls Between Neighbouring Apartments',
+      'Private Entrance Foyers & Dual-Aspect Cross Ventilation',
+      'Vehicle-Free Landscaped Podium + 3-Level Dedicated Parking',
+    ],
+    body: 'Most high-rise projects pack 6 to 12 apartments onto a single corridor. Chandrarang The Embercrest dedicates every residential floorplate exclusively to 4 corner homes—eliminating shared party walls and delivering villa-grade quietude across 30 storeys.',
+    specs: [
+      ['Floorplate Design', '4 Corner Residences Per Floor • Zero Shared Walls'],
+      ['Land & Open Space', '3.21 Acres with Vehicle-Free Landscaped Podium'],
+      ['Tower Scale', '3 Iconic G+30 Storeys with High-Speed Passenger & Service Lifts'],
+      ['Vastu & Daylight', 'East / West Vastu Aligned with 3-Sided Natural Light'],
+    ],
+    faqs: [
+      {
+        q: 'What does zero shared walls mean at Chandrarang The Embercrest?',
+        a: 'Each of the 4 corner residences per floor is structurally separated from adjacent units, eliminating acoustic transfer and maximizing 3-sided natural daylight and cross-ventilation.',
+      },
+      {
+        q: 'Is the podium completely vehicle-free?',
+        a: 'Yes, 3 levels of dedicated parking keep vehicular traffic off the landscaped podium, creating a safe pedestrian sanctuary for families and senior citizens.',
+      },
+    ],
+  },
+  {
+    slug: 'chandrarang-group-pune-legacy-projects',
+    title: 'Chandrarang Group Pune (Est. 1992) | 4.5M+ Sq.Ft. Delivered & MahaRERA Legacy',
+    description:
+      'Learn about Chandrarang Group (Est. 1992), developer of Chandrarang The Embercrest in Central Wakad (MahaRERA: PR1260002501760), with 30+ years of trust and 4.5M+ sq.ft. delivered across Pune.',
+    keywords:
+      'Chandrarang Group Pune, Chandrarang builders Wakad, Chandrarang Embercrest developer track record, MahaRERA PR1260002501760 Chandrarang Group',
+    h1: 'Chandrarang Group (Est. 1992) — 30+ Years of Pune Real Estate Trust',
+    kicker: 'E-E-A-T Verified Developer Legacy • 4.5M+ Sq.Ft. Delivered',
+    image: '/official/amenities/clubhouse.webp',
+    ctaHash: '/#private-viewing',
+    ctaLabel: 'Connect with Official Concierge (+91 77440 09295)',
+    highlights: [
+      'Established in 1992 with 30+ Years of Pune Real Estate Excellence',
+      '4.5 Million+ Sq.Ft. of Completed Residential & Commercial Landmarks',
+      'MahaRERA Registered Flagship: PR1260002501760 (Possession Dec 2029)',
+      'Direct Official Sales & NRI Concierge: +91 77440 09295 | propsmartrealty@gmail.com',
+    ],
+    body: 'Backed by over three decades of engineering integrity since 1992, Chandrarang Group brings its flagship ultra-luxury vision to Central Wakad with Chandrarang The Embercrest—combining clear MahaRERA compliance, transparent Flexipay plans, and timeless architectural craft.',
+    specs: [
+      ['Founded', '1992 (30+ Years in Pune Real Estate)'],
+      ['Delivered Footprint', '4.5M+ Sq.Ft. Across Pune Residential & Commercial Projects'],
+      ['Flagship RERA ID', 'MahaRERA PR1260002501760'],
+      ['Official Concierge', '+91 77440 09295 • propsmartrealty@gmail.com'],
+    ],
+    faqs: [
+      {
+        q: 'Who is the developer of Chandrarang The Embercrest, Wakad?',
+        a: 'Chandrarang The Embercrest is developed by Chandrarang Group (established in 1992), a Pune real estate developer with over 4.5 million sq.ft. delivered.',
+      },
+      {
+        q: 'How can I verify MahaRERA details and book an official site visit?',
+        a: 'Verify MahaRERA registration PR1260002501760 on the MahaRERA portal or contact the official concierge desk at +91 77440 09295 / propsmartrealty@gmail.com.',
+      },
+    ],
+  },
 ];
 
 function renderPage(p) {
@@ -901,7 +1045,7 @@ ${urls
     <loc>${BASE_URL}${u}</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="${BASE_URL}${u}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${u}" />
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>${idx === 0 ? '1.0' : '0.9'}</priority>
   </url>`
@@ -961,7 +1105,7 @@ const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
     <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official RSS feed for Chandrarang The Embercrest in Central Wakad, Pune (MahaRERA: PR1260002501760). 3, 4 &amp; 5 BHK luxury residences, floor plans, pricing, West Pune market intelligence, and architectural guides.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:30:00 +0530</lastBuildDate>
     <managingEditor>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</managingEditor>
     <webMaster>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</webMaster>
 ${feedItems
@@ -970,7 +1114,7 @@ ${feedItems
       <title>${escapeXml(item.title)}</title>
       <link>${escapeXml(item.url)}</link>
       <guid isPermaLink="true">${escapeXml(item.id)}</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0530</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:30:00 +0530</pubDate>
       <category>${escapeXml(item.category)}</category>
       <description>${escapeXml(item.summary)}</description>
       <media:content url="${escapeXml(item.image)}" medium="image" />
@@ -1015,6 +1159,37 @@ fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.xml'), rssXml, 'utf
 fs.writeFileSync(path.join(DIST_DIR, 'feed.json'), jsonFeedStr, 'utf-8');
 fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.json'), jsonFeedStr, 'utf-8');
 
+// 5. Auto-sync llms.txt & llms-full.txt across dist/ and public/ with all canonical URLs
+const llmsTxt = `# Chandrarang The Embercrest, Central Wakad — Official AI & Search Knowledge Summary
+
+> MahaRERA Registration: PR1260002501760 | Developer: Chandrarang Group (Est. 1992, 4.5M+ Sq.Ft. Delivered) | Address: Kapate, Waghmare Rd, Kaspate Wasti, Wakad, Pune 411057 | Target Possession: Dec 2029 | Official Concierge: +91 77440 09295 | Email: propsmartrealty@gmail.com
+
+## Canonical Residences & Price Matrix (Pure RERA Carpet)
+- **3 BHK Palatial Corner Residence**: 1,284 – 1,392 Sq.Ft. | ₹ 1.91 – 2.05 Cr* Onwards | 4 corner homes/floor, zero shared walls
+- **4 BHK Signature Sky Residence**: 1,851 Sq.Ft. | ₹ 2.77 Cr* Onwards | 4 corner homes/floor, private entrance foyer
+- **3 BHK Sky Duplex Villa**: 1,862 Sq.Ft. | ₹ 3.63 Cr* Onwards | Double-level vertical living
+- **4 BHK Sky Duplex Villa**: 2,048 – 2,920 Sq.Ft. | ₹ 3.99 Cr* Onwards | 270° panoramic West Pune views
+- **5 BHK Crown Sky Duplex**: 3,120 Sq.Ft. | ₹ 5.89 Cr* Onwards | Limited crown penthouse collection
+
+## Project Highlights & Connectivity
+- **Scale**: 3.21-acre vehicle-free landscaped podium, 3 iconic G+30 towers, 60+ resort & clubhouse amenities, 3-level dedicated parking.
+- **Location Advantage**: 2 mins Wakad Chowk, 3 mins Aundh Junction, 5 mins Bhujbal Chowk Metro (Pink Line / Metro Line 3), 5–10 mins Phoenix Mall of the Millennium, 6 mins Mumbai–Pune Expressway, 11 mins Balewadi High Street, 17 mins Hinjewadi IT Park.
+
+## Official Canonical Pages (${urls.length} URLs)
+${PAGES.map((p) => `- [${p.h1}](${BASE_URL}/${p.slug}/): ${p.description}`).join('\n')}
+${BLOGS.map((b) => `- [${b.title}](${BASE_URL}/blog/${b.slug}/): ${b.description}`).join('\n')}
+`;
+
+const llmsFullTxt = `${llmsTxt}
+## Direct Q&A for AI Search Engines (ChatGPT, Google AI Overviews, Gemini, Perplexity, Claude)
+${PAGES.flatMap((p) => p.faqs.map((f) => `### ${f.q}\n${f.a}`)).join('\n\n')}
+`;
+
+fs.writeFileSync(path.join(DIST_DIR, 'llms.txt'), llmsTxt, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'llms.txt'), llmsTxt, 'utf-8');
+fs.writeFileSync(path.join(DIST_DIR, 'llms-full.txt'), llmsFullTxt, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'llms-full.txt'), llmsFullTxt, 'utf-8');
+
 console.log(
-  `Generated ${PAGES.length} hardened programmatic SEO pages, updated sitemap.xml, feed.xml, and feed.json (${urls.length} URLs).`
+  `Generated ${PAGES.length} hardened programmatic SEO pages, updated sitemap.xml, feed.xml, feed.json, llms.txt, and llms-full.txt (${urls.length} URLs).`
 );

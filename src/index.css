@@ -1821,6 +1821,66 @@ textarea {
   border: 1px solid rgba(245, 158, 11, 0.28);
 }
 
+.market-tag-link {
+  text-decoration: none;
+  background: #ffffff;
+  color: #0f172a;
+  border-color: rgba(234, 88, 12, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.market-tag-link:hover {
+  background: #fff7e8;
+  color: #9a3412;
+  border-color: #ea580c;
+  transform: translateY(-1px);
+}
+
+.serp-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 0.75rem;
+}
+
+.serp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  text-align: left;
+  min-width: 680px;
+}
+
+.serp-table th {
+  padding: 0.8rem 0.9rem;
+  background: #fff7e8;
+  color: #9a3412;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(245, 158, 11, 0.35);
+}
+
+.serp-table td {
+  padding: 0.85rem 0.9rem;
+  border-bottom: 1px solid rgba(245, 158, 11, 0.18);
+  color: #334155;
+}
+
+.serp-table tbody tr:hover {
+  background: #fffdf8;
+}
+
+.serp-table-link {
+  color: #b45309;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.serp-table-link:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 1024px) {
   .market-grid {
     grid-template-columns: 1fr;

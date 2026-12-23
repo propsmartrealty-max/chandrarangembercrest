@@ -31,7 +31,10 @@ import {
   MASTER_PLANS,
   PROJECT_META,
   RESIDENCES,
+  RESIDENCE_COMPARISON_MATRIX,
+  SERP_PILLAR_LINKS,
   SPECIFICATIONS,
+  WEST_PUNE_BENCHMARK_MATRIX,
   type AmenityVisualItem,
   type GalleryItem,
   type ResidenceConfig,
@@ -1439,12 +1442,113 @@ export default function App() {
             }}
           >
             <span className="kicker" style={{ fontSize: '0.68rem' }}>
-              Chandrarang The Embercrest • Wakad Project Index
+              Official Price &amp; Carpet Matrix • MahaRERA PR1260002501760
             </span>
             <h3 style={{ marginTop: '0.35rem' }}>
-              Complete Project Specifications, Configurations &amp; Wakad Landmarks
+              Chandrarang The Embercrest, Wakad — Residence Configurations &amp; Price Guide
             </h3>
-            <div className="market-tags">
+            <div className="serp-table-wrap">
+              <table className="serp-table">
+                <thead>
+                  <tr>
+                    <th>Residence Type</th>
+                    <th>RERA Carpet Area</th>
+                    <th>Privacy &amp; Density</th>
+                    <th>Aspect &amp; Orientation</th>
+                    <th>Indicative Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {RESIDENCE_COMPARISON_MATRIX.map((row) => (
+                    <tr key={row.configuration}>
+                      <td>
+                        <a href={row.href} className="serp-table-link">
+                          {row.configuration}
+                        </a>
+                      </td>
+                      <td>{row.carpetArea}</td>
+                      <td>{row.density}</td>
+                      <td>{row.aspect}</td>
+                      <td>
+                        <strong>{row.priceGuide}</strong>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div
+            className="market-card"
+            style={{
+              marginTop: '1.5rem',
+              background: '#fffdf8',
+              borderColor: 'rgba(245, 158, 11, 0.35)',
+            }}
+          >
+            <span className="kicker" style={{ fontSize: '0.68rem' }}>
+              West Pune Luxury Micro-Market Comparison
+            </span>
+            <h3 style={{ marginTop: '0.35rem' }}>
+              Central Wakad vs. Baner, Balewadi, Aundh &amp; Hinjewadi Luxury Apartments
+            </h3>
+            <div className="serp-table-wrap">
+              <table className="serp-table">
+                <thead>
+                  <tr>
+                    <th>West Pune Corridor</th>
+                    <th>Floor Density</th>
+                    <th>3 BHK Carpet</th>
+                    <th>4 BHK Carpet</th>
+                    <th>Metro &amp; Value Advantage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {WEST_PUNE_BENCHMARK_MATRIX.map((row) => (
+                    <tr key={row.microMarket}>
+                      <td>
+                        <strong>{row.microMarket}</strong>
+                      </td>
+                      <td>{row.floorDensity}</td>
+                      <td>{row.threeBhkCarpet}</td>
+                      <td>{row.fourBhkCarpet}</td>
+                      <td>
+                        {row.metroAccess} • {row.highlight}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div
+            className="market-card"
+            style={{
+              marginTop: '1.5rem',
+              background: '#ffffff',
+              borderColor: 'rgba(245, 158, 11, 0.35)',
+            }}
+          >
+            <span className="kicker" style={{ fontSize: '0.68rem' }}>
+              Chandrarang The Embercrest • Dedicated Wakad &amp; West Pune Guides
+            </span>
+            <h3 style={{ marginTop: '0.35rem' }}>
+              Explore Floor Plans, Price Lists, Connectivity &amp; MahaRERA Pillar Pages
+            </h3>
+            <nav className="market-tags" aria-label="Chandrarang Embercrest Pillar Directory">
+              {SERP_PILLAR_LINKS.map((pillar) => (
+                <a
+                  key={pillar.href}
+                  href={pillar.href}
+                  className="market-tag market-tag-link"
+                >
+                  {pillar.label}
+                </a>
+              ))}
+            </nav>
+            <div className="market-tags" style={{ marginTop: '1rem', paddingTop: '1rem', borderTop: '1px solid rgba(245, 158, 11, 0.2)' }}>
               {EMBERCREST_WAKAD_KEYWORDS.map((kw) => (
                 <span key={kw} className="market-tag">
                   {kw}
