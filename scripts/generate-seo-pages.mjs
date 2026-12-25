@@ -1202,6 +1202,21 @@ ${urls
 fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf-8');
 
+const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${BASE_URL}/sitemap.xml</loc>
+    <lastmod>2026-12-25</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>${BASE_URL}/image-sitemap.xml</loc>
+    <lastmod>2026-12-25</lastmod>
+  </sitemap>
+</sitemapindex>
+`;
+fs.writeFileSync(path.join(DIST_DIR, 'sitemap-index.xml'), sitemapIndexXml, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap-index.xml'), sitemapIndexXml, 'utf-8');
+
 // 4. Generate synced RSS 2.0 (feed.xml) and JSON Feed 1.1 (feed.json) for Google, ChatGPT & AI fetchers
 const escapeXml = (str) =>
   String(str)
