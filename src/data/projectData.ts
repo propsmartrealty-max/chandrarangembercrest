@@ -388,6 +388,30 @@ export const FAQS: FaqItem[] = [
     q: 'Are Flexipay plans and bank home loans available?',
     a: 'Yes, Flexipay payment plans, spot-booking early-buy benefits, and pre-approved home loan tie-ups with leading nationalized and private banks are available through our Private Concierge Desk.',
   },
+  {
+    q: 'What are the 60+ amenities at Chandrarang The Embercrest, Wakad?',
+    a: 'The 3.21-acre vehicle-free podium and multi-level clubhouse feature an infinity-edge swimming pool, private mini theatre, co-working lounge, banquet hall, amphitheatre, multipurpose sports court, gymnasium, reflexology senior citizens’ plaza, and landscaped sky decks.',
+  },
+  {
+    q: 'Why is Kaspate Wasti in Central Wakad preferred over Baner or Hinjewadi?',
+    a: 'Kaspate Wasti sits between Hinjewadi IT Park (17 mins), Balewadi High Street (11 mins), and Aundh Junction (3 mins), offering larger 1,284–1,851 sq.ft. RERA carpet homes with 4-per-floor privacy at 15–25% better value than Baner.',
+  },
+  {
+    q: 'Are residences Vastu compliant with EV charging and 3-level parking?',
+    a: 'Yes, all corner residences are East/West Vastu-aligned with 3-sided natural light, supported by 3-level covered parking, EV charging bays, ANPR boom barriers, and 3-tier security.',
+  },
+  {
+    q: 'Can NRIs and outstation buyers book a residence remotely?',
+    a: 'Yes. Call or WhatsApp +91 77440 09295 or email propsmartrealty@gmail.com for live HD virtual site tours, digital floorplan walkthroughs, NRI home loan assistance, and RERA-transparent booking.',
+  },
+  {
+    q: 'How do I get the official brochure, floor plans, and all-inclusive cost sheet?',
+    a: 'You can inspect all original floor plans and master layouts directly on this site or request the official PDF brochure and unit-wise cost sheet via WhatsApp (+91 77440 09295) or the Private Viewing form.',
+  },
+  {
+    q: 'Who is the developer behind Chandrarang The Embercrest?',
+    a: 'Chandrarang Group (established 1992), a trusted Pune real estate developer with 30+ years of legacy and over 4.5 million sq.ft. of completed residential and commercial landmarks.',
+  },
 ];
 
 export const MARKET_CORRIDORS = [
@@ -553,6 +577,111 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     excerpt:
       'Reviewing Chandrarang Group’s 4.5M+ sq.ft. Pune delivery track record, Dec 2029 possession schedule, and RERA transparency.',
     image: '/official/amenities/clubhouse.webp',
+  },
+  {
+    slug: 'wakad-3-bhk-carpet-area-price-breakdown-2026',
+    category: 'Pricing & Carpet',
+    readTime: '5 Min Read',
+    date: '2026-12-25',
+    title: '3 BHK Luxury Flats in Wakad: 1,284 vs 1,392 Sq.Ft. Carpet & Cost Sheet',
+    excerpt:
+      'Detailed room-dimension and Flexipay price breakdown for 3 BHK corner homes starting ₹ 1.91 Cr* at Chandrarang The Embercrest.',
+    image: '/official/floorplans/3_BHK_1284_1392.webp',
+  },
+  {
+    slug: '4-bhk-1851-sqft-signature-homes-wakad-pune',
+    category: 'Flagship 4 BHK',
+    readTime: '5 Min Read',
+    date: '2026-12-25',
+    title: 'Inside the 1,851 Sq.Ft. 4 BHK Signature Residence at Embercrest Wakad',
+    excerpt:
+      'Why multi-generational CXO families choose 1,851 sq.ft. pure RERA carpet 4 BHK corner homes with private foyers in Central Wakad.',
+    image: '/official/floorplans/4_BHK_1851.webp',
+  },
+  {
+    slug: '5-bhk-crown-sky-duplex-3120-sqft-wakad-penthouse',
+    category: 'Crown Duplex',
+    readTime: '6 Min Read',
+    date: '2026-12-25',
+    title: '5 BHK Crown Sky Duplex (3,120 Sq.Ft.): Wakad’s Trophy Penthouse Collection',
+    excerpt:
+      'Exploring double-level sky-villa living, private entertainment decks, and panoramic West Pune views atop 30-storey towers.',
+    image: '/official/floorplans/5_BHK_Duplex_3120.webp',
+  },
+  {
+    slug: '60-plus-podium-clubhouse-amenities-embercrest-wakad',
+    category: 'Lifestyle & Club',
+    readTime: '5 Min Read',
+    date: '2026-12-25',
+    title: '60+ Resort & Clubhouse Amenities on a 3.21-Acre Vehicle-Free Podium',
+    excerpt:
+      'A complete tour of the infinity-edge pool, mini theatre, co-working lounge, amphitheatre, and wellness courts at Embercrest.',
+    image: '/official/amenities/pool.webp',
+  },
+  {
+    slug: 'wakad-vs-baner-balewadi-aundh-luxury-roi-2026',
+    category: 'Market Intelligence',
+    readTime: '6 Min Read',
+    date: '2026-12-25',
+    title: 'Wakad vs Baner, Balewadi & Aundh: Where Luxury Carpet & ROI Win in 2026',
+    excerpt:
+      'Data-backed comparison of per-sq.ft. value, floor density, Phoenix Mall proximity, and Metro Line 3 upside across West Pune.',
+    image: '/official/banners/deskban2.webp',
+  },
+  {
+    slug: 'vastu-ev-charging-smart-security-specifications-wakad',
+    category: 'Specifications',
+    readTime: '4 Min Read',
+    date: '2026-12-25',
+    title: 'Acoustic Glazing, Vastu Alignment, EV Bays & Smart Security at Embercrest',
+    excerpt:
+      'Inspecting the structural, flooring, Kohler/Grohe bathware, Low-E glass, and 3-tier ANPR security specifications.',
+    image: '/official/gallery/g4.webp',
+  },
+];
+
+export const BUYER_ARTIFACTS = [
+  {
+    code: 'ARTIFACT 01 • RERA',
+    title: 'MahaRERA PR1260002501760 Compliance Dossier',
+    summary: 'Verified registration details, Dec 2029 possession schedule, and Chandrarang Group (Est. 1992) delivery record.',
+    href: '/maharera-pr1260002501760-possession/',
+    cta: 'Inspect RERA Dossier',
+  },
+  {
+    code: 'ARTIFACT 02 • BLUEPRINTS',
+    title: 'Master Site Layout & 3/4/5 BHK Floor Plans',
+    summary: 'Original dimensioned floor plans (1,284–3,120 sq.ft.), 4-homes-per-floor core plans, and 3.21-acre podium map.',
+    href: '/floor-plans-master-layout/',
+    cta: 'Open Blueprints',
+  },
+  {
+    code: 'ARTIFACT 03 • PRICING',
+    title: 'Official Price List, Flexipay & Cost Sheet',
+    summary: 'Unit-wise indicative pricing from ₹ 1.91 Cr* to ₹ 5.89 Cr*, EMI breakdown, and Flexipay milestones.',
+    href: '/price-cost-sheet/',
+    cta: 'View Cost Sheet',
+  },
+  {
+    code: 'ARTIFACT 04 • BENCHMARK',
+    title: 'West Pune Micro-Market Comparison Report',
+    summary: 'Side-by-side carpet area, floor density, and metro ROI comparison across Wakad, Baner, Balewadi, Aundh & Hinjewadi.',
+    href: '/wakad-vs-baner-vs-balewadi-luxury-flats/',
+    cta: 'Read Benchmark',
+  },
+  {
+    code: 'ARTIFACT 05 • TRANSIT',
+    title: 'Kaspate Wasti, Phoenix Mall & Metro Map',
+    summary: 'Verified drive-time radius to Wakad Chowk (2m), Bhujbal Chowk Metro (5m), Phoenix Mall (5–10m), and Hinjewadi (17m).',
+    href: '/flats-near-phoenix-mall-bhujbal-chowk-metro-wakad/',
+    cta: 'View Transit Map',
+  },
+  {
+    code: 'ARTIFACT 06 • AI & FEEDS',
+    title: 'Verified LLM Knowledge Base & Feeds',
+    summary: 'Structured project specifications, FAQs, RSS 2.0, and JSON Feed 1.1 for Google, ChatGPT, and Gemini discovery.',
+    href: '/llms-full.txt',
+    cta: 'Open Knowledge Base',
   },
 ];
 

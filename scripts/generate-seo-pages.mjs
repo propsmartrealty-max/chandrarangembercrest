@@ -738,6 +738,7 @@ function renderPage(p) {
     <meta name="twitter:image" content="${BASE_URL}${p.image}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="${p.image}" fetchpriority="high" />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json">
       {
@@ -784,7 +785,7 @@ function renderPage(p) {
       <p class="kicker">${p.kicker}</p>
       <h1>${p.h1}</h1>
       <p class="lead">${p.body}</p>
-      <img class="hero-img" src="${p.image}" alt="${p.h1}" />
+      <img class="hero-img" src="${p.image}" alt="${p.h1}" fetchpriority="high" decoding="async" />
       <ul>
         ${p.highlights.map((h) => `<li>${h}</li>`).join('\n        ')}
       </ul>
@@ -937,6 +938,114 @@ const BLOGS = [
       },
     ],
   },
+  {
+    slug: 'wakad-3-bhk-carpet-area-price-breakdown-2026',
+    category: 'Pricing & Carpet',
+    title: '3 BHK Luxury Flats in Wakad: 1,284 vs 1,392 Sq.Ft. Carpet & Cost Sheet',
+    description:
+      'Detailed 3 BHK carpet area and Flexipay cost sheet breakdown (1,284–1,392 sq.ft. from ₹ 1.91 Cr*) at Chandrarang The Embercrest, Kaspate Wasti, Wakad.',
+    image: '/official/floorplans/3_BHK_1284_1392.webp',
+    sections: [
+      {
+        heading: '1. 1,284 Sq.Ft. vs 1,392 Sq.Ft. Pure RERA Carpet Comparison',
+        text: 'Both 3 BHK corner typologies feature a 23\'0" × 12\'0" living-dining salon, cantilevered deck, and zero shared walls. The 1,392 sq.ft. edition expands the bedroom wing and kitchen utility zone for larger family storage.',
+      },
+      {
+        heading: '2. Indicative Cost Sheet & Flexipay Schedule',
+        text: 'Starting at ₹ 1.91 Cr* onwards (₹ 1.91 – 2.05 Cr*), buyers can leverage Flexipay milestone plans and pre-approved home loans via +91 77440 09295.',
+      },
+    ],
+  },
+  {
+    slug: '4-bhk-1851-sqft-signature-homes-wakad-pune',
+    category: 'Flagship 4 BHK',
+    title: 'Inside the 1,851 Sq.Ft. 4 BHK Signature Residence at Embercrest Wakad',
+    description:
+      'Explore the 1,851 sq.ft. pure RERA carpet 4 BHK corner layout at Chandrarang The Embercrest, Wakad (₹ 2.77 Cr* onwards) with private foyer and dual balconies.',
+    image: '/official/floorplans/4_BHK_1851.webp',
+    sections: [
+      {
+        heading: '1. Multi-Generational 4 BHK Proportions',
+        text: 'With a 24\'7" × 13\'1" formal salon, 16\'2" × 9\'0" kitchen with store and dry balcony, and a dedicated master wing with walk-in wardrobe, the 4 BHK sets a benchmark for large-format Wakad living.',
+      },
+      {
+        heading: '2. 4 Corner Homes Per Floor Advantage',
+        text: 'Unlike crowded 8-flat corridors in Baner or Hinjewadi, each 4 BHK occupies an independent corner of the G+30 tower with 3-sided natural light.',
+      },
+    ],
+  },
+  {
+    slug: '5-bhk-crown-sky-duplex-3120-sqft-wakad-penthouse',
+    category: 'Crown Duplex',
+    title: '5 BHK Crown Sky Duplex (3,120 Sq.Ft.): Wakad’s Trophy Penthouse Collection',
+    description:
+      'Discover the 3,120 sq.ft. 5 BHK Crown Sky Duplex atop Chandrarang The Embercrest’s 30-storey towers in Central Wakad (₹ 5.89 Cr* onwards).',
+    image: '/official/floorplans/5_BHK_Duplex_3120.webp',
+    sections: [
+      {
+        heading: '1. Double-Level Penthouse Living',
+        text: 'Spanning 3,120 sq.ft. across two connected upper-tier levels, the 5 BHK Crown Duplex separates formal entertaining salons from private family suites.',
+      },
+      {
+        heading: '2. Unobstructed West Pune Skyline Views',
+        text: 'Positioned on the crown levels of 30-storey towers on 3.21 acres, residents enjoy panoramic Wakad and Mula River horizon vistas.',
+      },
+    ],
+  },
+  {
+    slug: '60-plus-podium-clubhouse-amenities-embercrest-wakad',
+    category: 'Lifestyle & Club',
+    title: '60+ Resort & Clubhouse Amenities on a 3.21-Acre Vehicle-Free Podium',
+    description:
+      'Explore all 60+ clubhouse and podium amenities at Chandrarang The Embercrest, Wakad: infinity pool, mini theatre, co-working lounge, sports court, and amphitheatre.',
+    image: '/official/amenities/pool.webp',
+    sections: [
+      {
+        heading: '1. Multi-Level Clubhouse & Wellness Suites',
+        text: 'Residents enjoy a resort-style swimming pool, gymnasium, indoor games lounge, private mini theatre, co-working studio, and celebratory banquet hall.',
+      },
+      {
+        heading: '2. Vehicle-Free Biophilic Podium',
+        text: 'Three dedicated parking levels keep vehicles off the podium, creating safe landscaped gardens, reflexology plazas, amphitheatre seating, and multi-sport courts.',
+      },
+    ],
+  },
+  {
+    slug: 'wakad-vs-baner-balewadi-aundh-luxury-roi-2026',
+    category: 'Market Intelligence',
+    title: 'Wakad vs Baner, Balewadi & Aundh: Where Luxury Carpet & ROI Win in 2026',
+    description:
+      'Data-backed West Pune real estate comparison: Central Wakad at Chandrarang Embercrest vs Baner, Balewadi High Street, Aundh, and Hinjewadi.',
+    image: '/official/banners/deskban2.webp',
+    sections: [
+      {
+        heading: '1. Pure Carpet Efficiency vs Ticket Size',
+        text: 'While Baner and Balewadi 3 & 4 BHKs command ₹ 2.35–3.60 Cr* for smaller footprints in denser towers, Chandrarang Embercrest delivers 1,284–1,851 sq.ft. from ₹ 1.91 Cr* with 4 homes per floor.',
+      },
+      {
+        heading: '2. Transit-Led Appreciation',
+        text: 'Proximity to Bhujbal Chowk Metro (5 mins), Phoenix Mall (5–10 mins), and Hinjewadi IT Park (17 mins) anchors strong rental and resale demand.',
+      },
+    ],
+  },
+  {
+    slug: 'vastu-ev-charging-smart-security-specifications-wakad',
+    category: 'Specifications',
+    title: 'Acoustic Glazing, Vastu Alignment, EV Bays & Smart Security at Embercrest',
+    description:
+      'Inspect structural, flooring, Kohler/Grohe bathware, Low-E acoustic glass, Vastu, and EV charging specifications at Chandrarang The Embercrest, Wakad.',
+    image: '/official/gallery/g4.webp',
+    sections: [
+      {
+        heading: '1. Acoustic Comfort & Vastu Engineering',
+        text: 'East/West Vastu-aligned corner layouts pair with floor-to-ceiling anodized aluminium Low-E acoustic glazing, biometric smart locks, and Italian marble-finish flooring.',
+      },
+      {
+        heading: '2. EV-Ready Parking & 3-Tier Security',
+        text: 'Every tower integrates 3-level covered parking with EV charging provisions, ANPR boom barriers, video door phones, and 100% DG backup for lifts and common zones.',
+      },
+    ],
+  },
 ];
 
 function renderBlog(b) {
@@ -947,12 +1056,43 @@ function renderBlog(b) {
     headline: b.title,
     description: b.description,
     image: `${BASE_URL}${b.image}`,
-    datePublished: '2026-12-13',
-    dateModified: '2026-12-13',
+    datePublished: '2026-12-25',
+    dateModified: '2026-12-25',
     inLanguage: 'en-IN',
     author: { '@type': 'Organization', name: 'Chandrarang Group' },
     publisher: { '@type': 'Organization', name: 'Chandrarang Group' },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+  };
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Chandrarang The Embercrest, Wakad', item: `${BASE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Insights & Guides', item: `${BASE_URL}/#insights` },
+      { '@type': 'ListItem', position: 3, name: b.title, item: canonical },
+    ],
+  };
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `What are the key specifications for ${b.category} at Chandrarang The Embercrest, Wakad?`,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: `${b.description} MahaRERA Registration: PR1260002501760. Official Concierge: +91 77440 09295.`,
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How can I book a private site visit or request the official cost sheet?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Call or WhatsApp +91 77440 09295, or email propsmartrealty@gmail.com to schedule a private walkthrough at Kaspate Wasti, Central Wakad.',
+        },
+      },
+    ],
   };
   return `<!doctype html>
 <html lang="en-IN">
@@ -981,8 +1121,11 @@ function renderBlog(b) {
     <meta property="og:image" content="${BASE_URL}${b.image}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="${b.image}" fetchpriority="high" />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
+    <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
     <style>
       *{box-sizing:border-box;margin:0;padding:0}
       body{font-family:'Plus Jakarta Sans',sans-serif;background:#fffdf9;color:#0f172a;line-height:1.75}
@@ -1005,11 +1148,13 @@ function renderBlog(b) {
         <a href="/"><img src="/official/logo/logo.svg" alt="Chandrarang The Embercrest Wakad" /></a>
         <a class="btn" href="/#insights">All Guides</a>
       </header>
-      <p class="kicker">${b.category} • Chandrarang The Embercrest, Wakad</p>
-      <h1>${b.title}</h1>
-      <p>${b.description}</p>
-      <img class="hero-img" src="${b.image}" alt="${b.title}" />
-      ${b.sections.map((s) => `<section><h2>${s.heading}</h2><p>${s.text}</p></section>`).join('\n      ')}
+      <article>
+        <p class="kicker">${b.category} • Chandrarang The Embercrest, Wakad</p>
+        <h1>${b.title}</h1>
+        <p>${b.description}</p>
+        <img class="hero-img" src="${b.image}" alt="${b.title}" fetchpriority="high" decoding="async" />
+        ${b.sections.map((s) => `<section><h2>${s.heading}</h2><p>${s.text}</p></section>`).join('\n        ')}
+      </article>
       <div style="margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.85rem">
         <a class="btn" href="/#private-viewing">Book Private Viewing</a>
         <a class="btn" style="background:#0f172a" href="tel:+917744009295">Call +91 77440 09295</a>
@@ -1045,7 +1190,7 @@ ${urls
     <loc>${BASE_URL}${u}</loc>
     <xhtml:link rel="alternate" hreflang="en-IN" href="${BASE_URL}${u}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}${u}" />
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>${idx === 0 ? '1.0' : '0.9'}</priority>
   </url>`
@@ -1075,7 +1220,7 @@ const feedItems = [
       'MahaRERA PR1260002501760. Flagship 3.21-acre ultra-luxury residential landmark in Central Wakad, Pune. 3 BHK (1,284-1,392 sq.ft. from Rs 1.91 Cr*), 4 BHK (1,851 sq.ft. from Rs 2.77 Cr*), and 5 BHK Crown Duplexes (3,120 sq.ft. from Rs 5.89 Cr*). Only 4 corner homes per floor. Call/WhatsApp +91 77440 09295.',
     image: `${BASE_URL}/official/banners/deskban1.webp`,
     category: 'Central Wakad Luxury Residences',
-    datePublished: '2026-12-15T00:00:00+05:30',
+    datePublished: '2026-12-25T00:00:00+05:30',
   },
   ...PAGES.map((p) => ({
     id: `${BASE_URL}/${p.slug}/`,
@@ -1084,7 +1229,7 @@ const feedItems = [
     summary: p.description,
     image: `${BASE_URL}${p.image}`,
     category: p.kicker,
-    datePublished: '2026-12-15T00:00:00+05:30',
+    datePublished: '2026-12-25T00:00:00+05:30',
   })),
   ...BLOGS.map((b) => ({
     id: `${BASE_URL}/blog/${b.slug}/`,
@@ -1093,7 +1238,7 @@ const feedItems = [
     summary: b.description,
     image: `${BASE_URL}${b.image}`,
     category: b.category,
-    datePublished: '2026-12-15T00:00:00+05:30',
+    datePublished: '2026-12-25T00:00:00+05:30',
   })),
 ];
 
@@ -1105,7 +1250,7 @@ const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
     <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official RSS feed for Chandrarang The Embercrest in Central Wakad, Pune (MahaRERA: PR1260002501760). 3, 4 &amp; 5 BHK luxury residences, floor plans, pricing, West Pune market intelligence, and architectural guides.</description>
     <language>en-IN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:25:00 +0530</lastBuildDate>
     <managingEditor>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</managingEditor>
     <webMaster>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</webMaster>
 ${feedItems
@@ -1114,7 +1259,7 @@ ${feedItems
       <title>${escapeXml(item.title)}</title>
       <link>${escapeXml(item.url)}</link>
       <guid isPermaLink="true">${escapeXml(item.id)}</guid>
-      <pubDate>Wed, 23 Dec 2026 08:30:00 +0530</pubDate>
+      <pubDate>Fri, 25 Dec 2026 23:25:00 +0530</pubDate>
       <category>${escapeXml(item.category)}</category>
       <description>${escapeXml(item.summary)}</description>
       <media:content url="${escapeXml(item.image)}" medium="image" />

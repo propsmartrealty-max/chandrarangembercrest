@@ -21,6 +21,7 @@ import {
 import {
   AMENITIES,
   BLOG_ARTICLES,
+  BUYER_ARTIFACTS,
   CONNECTIVITY,
   EMBERCREST_WAKAD_KEYWORDS,
   FAQS,
@@ -1594,6 +1595,52 @@ export default function App() {
                 </div>
               </a>
             ))}
+          </div>
+
+          <div id="buyer-artifacts" style={{ marginTop: '3.5rem' }}>
+            <p className="kicker">Official RERA, Blueprint &amp; Market Dossiers</p>
+            <h3 className="section-heading" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)' }}>
+              Verified Buyer Artifacts for Chandrarang The Embercrest.
+            </h3>
+            <div className="market-grid" style={{ marginTop: '1.5rem' }}>
+              {BUYER_ARTIFACTS.map((art) => (
+                <a
+                  key={art.code}
+                  href={art.href}
+                  className="market-card"
+                  style={{
+                    textDecoration: 'none',
+                    background: '#ffffff',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'space-between',
+                    gap: '0.65rem',
+                  }}
+                >
+                  <div>
+                    <span className="kicker" style={{ fontSize: '0.66rem' }}>
+                      {art.code}
+                    </span>
+                    <h4
+                      style={{
+                        fontFamily: 'var(--font-serif)',
+                        fontSize: '1.28rem',
+                        color: '#0f172a',
+                        marginTop: '0.35rem',
+                      }}
+                    >
+                      {art.title}
+                    </h4>
+                    <p style={{ fontSize: '0.86rem', color: 'var(--text-muted-dark)', lineHeight: 1.6, marginTop: '0.4rem' }}>
+                      {art.summary}
+                    </p>
+                  </div>
+                  <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#b45309', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                    {art.cta} <ArrowUpRight size={14} />
+                  </span>
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </section>
