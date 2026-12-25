@@ -1218,6 +1218,9 @@ const feedItems = [
     title: 'Chandrarang The Embercrest, Central Wakad | 3, 4 & 5 BHK Ultra-Luxury Residences',
     summary:
       'MahaRERA PR1260002501760. Flagship 3.21-acre ultra-luxury residential landmark in Central Wakad, Pune. 3 BHK (1,284-1,392 sq.ft. from Rs 1.91 Cr*), 4 BHK (1,851 sq.ft. from Rs 2.77 Cr*), and 5 BHK Crown Duplexes (3,120 sq.ft. from Rs 5.89 Cr*). Only 4 corner homes per floor. Call/WhatsApp +91 77440 09295.',
+    contentHtml: `<p><img src="${BASE_URL}/official/banners/deskban1.webp" alt="Chandrarang The Embercrest, Central Wakad" /></p><p><strong>Chandrarang The Embercrest</strong> at Kapate, Waghmare Rd, Kaspate Wasti, Central Wakad, Pune 411057 (MahaRERA: <strong>PR1260002501760</strong>) spans 3.21 acres across 3 iconic G+30 high-rise towers with only 4 corner residences per floor, zero shared walls, and 60+ podium and clubhouse amenities.</p><h2>Residences &amp; Indicative Price Matrix</h2><ul><li><strong>3 BHK Palatial Corner:</strong> 1,284–1,392 Sq.Ft. Carpet • ₹ 1.91 – 2.05 Cr* Onwards</li><li><strong>4 BHK Signature Sky Residence:</strong> 1,851 Sq.Ft. Carpet • ₹ 2.77 Cr* Onwards</li><li><strong>3 BHK Sky Duplex Villa:</strong> 1,862 Sq.Ft. Carpet • ₹ 3.63 Cr* Onwards</li><li><strong>4 BHK Sky Duplex Villa:</strong> 2,048–2,920 Sq.Ft. Carpet • ₹ 3.99 Cr* Onwards</li><li><strong>5 BHK Crown Sky Duplex:</strong> 3,120 Sq.Ft. Carpet • ₹ 5.89 Cr* Onwards</li></ul><h2>West Pune Connectivity &amp; Landmarks</h2><p>2 mins Wakad Chowk • 3 mins Aundh Junction • 5 mins Bhujbal Chowk Pink Line Metro • 5–10 mins Phoenix Mall of the Millennium • 6 mins Mumbai–Pune Expressway • 11 mins Balewadi High Street • 17 mins Hinjewadi IT Park. Target Possession: Dec 2029. Official Concierge: +91 77440 09295 | propsmartrealty@gmail.com.</p>`,
+    contentText:
+      'Chandrarang The Embercrest at Kaspate Wasti, Central Wakad, Pune 411057 (MahaRERA: PR1260002501760) spans 3.21 acres across 3 G+30 towers with 4 corner homes per floor, zero shared walls, and 60+ amenities. Configurations: 3 BHK (1,284-1,392 sq.ft., Rs 1.91-2.05 Cr*), 4 BHK (1,851 sq.ft., Rs 2.77 Cr*), 3 BHK Duplex (1,862 sq.ft., Rs 3.63 Cr*), 4 BHK Duplex (2,048-2,920 sq.ft., Rs 3.99 Cr*), 5 BHK Crown Duplex (3,120 sq.ft., Rs 5.89 Cr*). Connectivity: 2 mins Wakad Chowk, 5 mins Bhujbal Chowk Metro & Phoenix Mall, 11 mins Balewadi High Street, 17 mins Hinjewadi IT Park. Possession: Dec 2029. Concierge: +91 77440 09295 | propsmartrealty@gmail.com.',
     image: `${BASE_URL}/official/banners/deskban1.webp`,
     category: 'Central Wakad Luxury Residences',
     datePublished: '2026-12-25T00:00:00+05:30',
@@ -1227,6 +1230,8 @@ const feedItems = [
     url: `${BASE_URL}/${p.slug}/`,
     title: p.title,
     summary: p.description,
+    contentHtml: `<p><img src="${BASE_URL}${p.image}" alt="${escapeXml(p.h1)}" /></p><p>${p.body}</p><h3>Key Highlights</h3><ul>${p.highlights.map((h) => `<li>${h}</li>`).join('')}</ul><h3>Architectural &amp; Project Specifications</h3><table><tbody>${p.specs.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</tbody></table><h3>Frequently Asked Questions</h3>${p.faqs.map((f) => `<p><strong>${f.q}</strong><br/>${f.a}</p>`).join('')}<p>MahaRERA: PR1260002501760 • Official Concierge: +91 77440 09295 • propsmartrealty@gmail.com</p>`,
+    contentText: `${p.body} Highlights: ${p.highlights.join(' | ')}. Specifications: ${p.specs.map(([k, v]) => `${k}: ${v}`).join(' | ')}. FAQs: ${p.faqs.map((f) => `${f.q} ${f.a}`).join(' ')} MahaRERA: PR1260002501760. Concierge: +91 77440 09295.`,
     image: `${BASE_URL}${p.image}`,
     category: p.kicker,
     datePublished: '2026-12-25T00:00:00+05:30',
@@ -1236,6 +1241,8 @@ const feedItems = [
     url: `${BASE_URL}/blog/${b.slug}/`,
     title: b.title,
     summary: b.description,
+    contentHtml: `<p><img src="${BASE_URL}${b.image}" alt="${escapeXml(b.title)}" /></p><p>${b.description}</p>${b.sections.map((s) => `<h2>${s.heading}</h2><p>${s.text}</p>`).join('')}<p><strong>MahaRERA Registration:</strong> PR1260002501760 • <strong>Official Concierge:</strong> +91 77440 09295 • <a href="${BASE_URL}/#private-viewing">Book Private Viewing</a></p>`,
+    contentText: `${b.description} ${b.sections.map((s) => `${s.heading}: ${s.text}`).join(' ')} MahaRERA: PR1260002501760. Concierge: +91 77440 09295.`,
     image: `${BASE_URL}${b.image}`,
     category: b.category,
     datePublished: '2026-12-25T00:00:00+05:30',
@@ -1243,14 +1250,14 @@ const feedItems = [
 ];
 
 const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Chandrarang The Embercrest, Central Wakad — Official Updates &amp; Residences Feed</title>
     <link>${BASE_URL}/</link>
     <atom:link href="${BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Official RSS feed for Chandrarang The Embercrest in Central Wakad, Pune (MahaRERA: PR1260002501760). 3, 4 &amp; 5 BHK luxury residences, floor plans, pricing, West Pune market intelligence, and architectural guides.</description>
+    <description>Official full-content RSS feed for Chandrarang The Embercrest in Central Wakad, Pune (MahaRERA: PR1260002501760). 3, 4 &amp; 5 BHK luxury residences, floor plans, pricing, West Pune market intelligence, and architectural guides.</description>
     <language>en-IN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:25:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:35:00 +0530</lastBuildDate>
     <managingEditor>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</managingEditor>
     <webMaster>propsmartrealty@gmail.com (Chandrarang The Embercrest Concierge)</webMaster>
 ${feedItems
@@ -1259,10 +1266,14 @@ ${feedItems
       <title>${escapeXml(item.title)}</title>
       <link>${escapeXml(item.url)}</link>
       <guid isPermaLink="true">${escapeXml(item.id)}</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:00 +0530</pubDate>
+      <pubDate>Fri, 25 Dec 2026 23:35:00 +0530</pubDate>
+      <dc:creator>Chandrarang Group</dc:creator>
       <category>${escapeXml(item.category)}</category>
       <description>${escapeXml(item.summary)}</description>
-      <media:content url="${escapeXml(item.image)}" medium="image" />
+      <content:encoded><![CDATA[${item.contentHtml}]]></content:encoded>
+      <media:content url="${escapeXml(item.image)}" medium="image">
+        <media:title>${escapeXml(item.title)}</media:title>
+      </media:content>
     </item>`
   )
   .join('\n')}
@@ -1276,7 +1287,7 @@ const jsonFeed = {
   home_page_url: `${BASE_URL}/`,
   feed_url: `${BASE_URL}/feed.json`,
   description:
-    'Official JSON Feed for Chandrarang The Embercrest, Central Wakad, Pune (MahaRERA: PR1260002501760). Covers 3, 4 & 5 BHK residences, pricing, floor plans, connectivity, and West Pune luxury real estate intelligence.',
+    'Official full-content JSON Feed for Chandrarang The Embercrest, Central Wakad, Pune (MahaRERA: PR1260002501760). Covers 3, 4 & 5 BHK residences, pricing, floor plans, connectivity, and West Pune luxury real estate intelligence.',
   language: 'en-IN',
   icon: `${BASE_URL}/official/logo/icon-512.png`,
   favicon: `${BASE_URL}/official/logo/icon-192.png`,
@@ -1291,9 +1302,11 @@ const jsonFeed = {
     url: item.url,
     title: item.title,
     summary: item.summary,
-    content_text: item.summary,
+    content_text: item.contentText,
+    content_html: item.contentHtml,
     image: item.image,
     date_published: item.datePublished,
+    authors: [{ name: 'Chandrarang Group', url: `${BASE_URL}/` }],
     tags: [item.category, 'Chandrarang The Embercrest', 'Central Wakad', 'Pune Luxury Real Estate'],
   })),
 };
@@ -1303,6 +1316,132 @@ fs.writeFileSync(path.join(DIST_DIR, 'feed.xml'), rssXml, 'utf-8');
 fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.xml'), rssXml, 'utf-8');
 fs.writeFileSync(path.join(DIST_DIR, 'feed.json'), jsonFeedStr, 'utf-8');
 fs.writeFileSync(path.resolve(process.cwd(), 'public', 'feed.json'), jsonFeedStr, 'utf-8');
+
+// 4b. Auto-sync enriched Google Merchant / Google Products XML feed (google-products.xml)
+const googleProducts = [
+  {
+    id: 'EMBERCREST-3BHK',
+    title: 'Chandrarang The Embercrest 3 BHK Palatial Residence (1,284–1,392 Sq.Ft.) — Central Wakad, Pune',
+    description:
+      'Corner 3 BHK luxury apartment (1,284–1,392 sq.ft. pure RERA carpet) with zero shared walls, private entrance foyer, and cantilevered sky deck across 3 G+30 towers on 3.21 acres in Kaspate Wasti, Central Wakad, Pune. 4 homes per floor, 60+ podium & clubhouse amenities, 5 mins to Bhujbal Chowk Metro & Phoenix Mall, 17 mins to Hinjewadi IT Park. MahaRERA: PR1260002501760. Target Possession: Dec 2029. Concierge: +91 77440 09295.',
+    link: `${BASE_URL}/3-bhk-luxury-flats-wakad/`,
+    image: `${BASE_URL}/official/floorplans/3_BHK_1284_1392.webp`,
+    additionalImages: [`${BASE_URL}/official/gallery/g1.webp`, `${BASE_URL}/official/banners/deskban1.webp`],
+    price: '19100000.00 INR',
+    mpn: 'PR1260002501760-3BHK',
+    productType: 'Real Estate > Luxury Apartments > 3 BHK Wakad Pune',
+    carpet: '1,284 - 1,392 Sq.Ft.',
+    density: '4 Corner Homes / Floor',
+    configLabel: '3 BHK',
+  },
+  {
+    id: 'EMBERCREST-4BHK',
+    title: 'Chandrarang The Embercrest 4 BHK Signature Residence (1,851 Sq.Ft.) — Central Wakad, Pune',
+    description:
+      'Expansive 4 BHK signature luxury apartment (1,851 sq.ft. pure RERA carpet) with formal 24\'7" x 13\'1" living-dining salon, walk-in wardrobe, dual balconies, and zero shared walls in Central Wakad, Pune. 4 corner homes per floor across 3.21-acre vehicle-free podium with 60+ amenities. 5 mins to Bhujbal Chowk Metro & Phoenix Mall. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.',
+    link: `${BASE_URL}/4-bhk-luxury-apartments-wakad/`,
+    image: `${BASE_URL}/official/floorplans/4_BHK_1851.webp`,
+    additionalImages: [`${BASE_URL}/official/gallery/g2.webp`, `${BASE_URL}/official/banners/deskban2.webp`],
+    price: '27700000.00 INR',
+    mpn: 'PR1260002501760-4BHK',
+    productType: 'Real Estate > Luxury Apartments > 4 BHK Wakad Pune',
+    carpet: '1,851 Sq.Ft.',
+    density: '4 Corner Homes / Floor',
+    configLabel: '4 BHK',
+  },
+  {
+    id: 'EMBERCREST-3BHK-DUPLEX',
+    title: 'Chandrarang The Embercrest 3 BHK Sky Duplex (1,862 Sq.Ft.) — Central Wakad, Pune',
+    description:
+      'Two-level 3 BHK sky duplex residence (1,862 sq.ft. RERA carpet) with internal staircase, double-level spatial zoning, and elevated horizon views in Central Wakad, West Pune. Includes 60+ resort amenities, 3-level covered parking, and EV charging bays. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.',
+    link: `${BASE_URL}/3-bhk-duplex-wakad/`,
+    image: `${BASE_URL}/official/gallery/g4.webp`,
+    additionalImages: [`${BASE_URL}/official/floorplans/3bhk_detailed_dimensions.webp`],
+    price: '36300000.00 INR',
+    mpn: 'PR1260002501760-3BHKD',
+    productType: 'Real Estate > Sky Duplexes > 3 BHK Duplex Wakad Pune',
+    carpet: '1,862 Sq.Ft.',
+    density: 'Limited Sky Collection',
+    configLabel: '3 BHK Duplex',
+  },
+  {
+    id: 'EMBERCREST-4BHK-DUPLEX',
+    title: 'Chandrarang The Embercrest 4 BHK Sky Duplex (2,048–2,920 Sq.Ft.) — Central Wakad, Pune',
+    description:
+      'Bespoke 4 BHK sky villa duplex spanning 2,048 to 2,920 sq.ft. RERA carpet atop G+30 towers in Central Wakad, Pune. 270-degree West Pune skyline views, private sky terrace, and 3.21-acre vehicle-free podium with 60+ amenities. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.',
+    link: `${BASE_URL}/4-bhk-duplex-wakad/`,
+    image: `${BASE_URL}/official/gallery/g5.webp`,
+    additionalImages: [`${BASE_URL}/official/floorplans/4bhk_detailed_dimensions.webp`],
+    price: '39900000.00 INR',
+    mpn: 'PR1260002501760-4BHKD',
+    productType: 'Real Estate > Sky Duplexes > 4 BHK Duplex Wakad Pune',
+    carpet: '2,048 - 2,920 Sq.Ft.',
+    density: 'Bespoke G+30 Upper Tier',
+    configLabel: '4 BHK Duplex',
+  },
+  {
+    id: 'EMBERCREST-5BHK-DUPLEX',
+    title: 'Chandrarang The Embercrest 5 BHK Crown Sky Duplex (3,120 Sq.Ft.) — Central Wakad, Pune',
+    description:
+      'Limited-edition 5 BHK Crown Sky Duplex (3,120 sq.ft. RERA carpet) with 270-degree unobstructed Wakad & Mula River horizon views atop 30-storey towers in Central Wakad, West Pune. Double-level penthouse entertaining decks, 60+ clubhouse amenities, MahaRERA: PR1260002501760. Concierge: +91 77440 09295.',
+    link: `${BASE_URL}/5-bhk-sky-duplex-wakad/`,
+    image: `${BASE_URL}/official/floorplans/5_BHK_Duplex_3120.webp`,
+    additionalImages: [`${BASE_URL}/official/gallery/g7.webp`, `${BASE_URL}/official/amenities/pool.webp`],
+    price: '58900000.00 INR',
+    mpn: 'PR1260002501760-5BHKD',
+    productType: 'Real Estate > Crown Penthouses > 5 BHK Crown Duplex Wakad Pune',
+    carpet: '3,120 Sq.Ft.',
+    density: 'Crown Penthouse Tier',
+    configLabel: '5 BHK Crown Duplex',
+  },
+];
+
+const googleProductsXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+  <channel>
+    <title>Chandrarang The Embercrest, Central Wakad — Luxury Residences Catalog</title>
+    <link>${BASE_URL}/</link>
+    <description>Official 3, 4 &amp; 5 BHK luxury residences and sky duplexes at Chandrarang The Embercrest, Central Wakad, Pune. MahaRERA: PR1260002501760.</description>
+${googleProducts
+  .map(
+    (gp) => `    <item>
+      <g:id>${gp.id}</g:id>
+      <g:title>${escapeXml(gp.title)}</g:title>
+      <g:description>${escapeXml(gp.description)}</g:description>
+      <g:link>${escapeXml(gp.link)}</g:link>
+      <g:image_link>${escapeXml(gp.image)}</g:image_link>
+${gp.additionalImages.map((img) => `      <g:additional_image_link>${escapeXml(img)}</g:additional_image_link>`).join('\n')}
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</availability>
+      <g:price>${gp.price}</g:price>
+      <g:brand>Chandrarang Group</g:brand>
+      <g:mpn>${gp.mpn}</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>${escapeXml(gp.productType)}</g:product_type>
+      <g:size>${escapeXml(gp.carpet)}</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>${escapeXml(gp.configLabel)}</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>${escapeXml(gp.density)}</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>${escapeXml(gp.carpet)}</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
+    </item>`
+  )
+  .join('\n')}
+  </channel>
+</rss>
+`;
+
+fs.writeFileSync(path.join(DIST_DIR, 'google-products.xml'), googleProductsXml, 'utf-8');
+fs.writeFileSync(path.resolve(process.cwd(), 'public', 'google-products.xml'), googleProductsXml, 'utf-8');
 
 // 5. Auto-sync llms.txt & llms-full.txt across dist/ and public/ with all canonical URLs
 const llmsTxt = `# Chandrarang The Embercrest, Central Wakad — Official AI & Search Knowledge Summary

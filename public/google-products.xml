@@ -1,81 +1,161 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
-    <title>Chandrarang The Embercrest, Wakad — Luxury Residences Catalog</title>
+    <title>Chandrarang The Embercrest, Central Wakad — Luxury Residences Catalog</title>
     <link>https://chandrarangembercrest.in/</link>
-    <description>Official 3, 4 &amp; 5 BHK luxury residences and sky duplexes at Chandrarang The Embercrest, Wakad, Pune. MahaRERA: PR1260002501760.</description>
+    <description>Official 3, 4 &amp; 5 BHK luxury residences and sky duplexes at Chandrarang The Embercrest, Central Wakad, Pune. MahaRERA: PR1260002501760.</description>
     <item>
       <g:id>EMBERCREST-3BHK</g:id>
-      <g:title>Chandrarang The Embercrest 3 BHK Palatial Residence (1,284–1,392 Sq.Ft.) — Wakad, Pune</g:title>
-      <g:description>Corner 3 BHK luxury apartment with zero shared walls, private foyer, and cantilevered sky deck across G+30 towers in Kaspate Wasti, Wakad, Pune.</g:description>
+      <g:title>Chandrarang The Embercrest 3 BHK Palatial Residence (1,284–1,392 Sq.Ft.) — Central Wakad, Pune</g:title>
+      <g:description>Corner 3 BHK luxury apartment (1,284–1,392 sq.ft. pure RERA carpet) with zero shared walls, private entrance foyer, and cantilevered sky deck across 3 G+30 towers on 3.21 acres in Kaspate Wasti, Central Wakad, Pune. 4 homes per floor, 60+ podium &amp; clubhouse amenities, 5 mins to Bhujbal Chowk Metro &amp; Phoenix Mall, 17 mins to Hinjewadi IT Park. MahaRERA: PR1260002501760. Target Possession: Dec 2029. Concierge: +91 77440 09295.</g:description>
       <g:link>https://chandrarangembercrest.in/3-bhk-luxury-flats-wakad/</g:link>
       <g:image_link>https://chandrarangembercrest.in/official/floorplans/3_BHK_1284_1392.webp</g:image_link>
       <g:additional_image_link>https://chandrarangembercrest.in/official/gallery/g1.webp</g:additional_image_link>
+      <g:additional_image_link>https://chandrarangembercrest.in/official/banners/deskban1.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>in_stock</availability>
       <g:price>19100000.00 INR</g:price>
       <g:brand>Chandrarang Group</g:brand>
       <g:mpn>PR1260002501760-3BHK</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Real Estate &gt; Luxury Apartments &gt; Wakad Pune</g:product_type>
+      <g:product_type>Real Estate &gt; Luxury Apartments &gt; 3 BHK Wakad Pune</g:product_type>
+      <g:size>1,284 - 1,392 Sq.Ft.</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>3 BHK</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>4 Corner Homes / Floor</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>1,284 - 1,392 Sq.Ft.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>EMBERCREST-4BHK</g:id>
-      <g:title>Chandrarang The Embercrest 4 BHK Signature Residence (1,851 Sq.Ft.) — Wakad, Pune</g:title>
-      <g:description>Expansive 4 BHK signature luxury apartment with dual master suites, walk-in wardrobe, and panoramic views in Wakad Central, Pune.</g:description>
+      <g:title>Chandrarang The Embercrest 4 BHK Signature Residence (1,851 Sq.Ft.) — Central Wakad, Pune</g:title>
+      <g:description>Expansive 4 BHK signature luxury apartment (1,851 sq.ft. pure RERA carpet) with formal 24&apos;7&quot; x 13&apos;1&quot; living-dining salon, walk-in wardrobe, dual balconies, and zero shared walls in Central Wakad, Pune. 4 corner homes per floor across 3.21-acre vehicle-free podium with 60+ amenities. 5 mins to Bhujbal Chowk Metro &amp; Phoenix Mall. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.</g:description>
       <g:link>https://chandrarangembercrest.in/4-bhk-luxury-apartments-wakad/</g:link>
       <g:image_link>https://chandrarangembercrest.in/official/floorplans/4_BHK_1851.webp</g:image_link>
       <g:additional_image_link>https://chandrarangembercrest.in/official/gallery/g2.webp</g:additional_image_link>
+      <g:additional_image_link>https://chandrarangembercrest.in/official/banners/deskban2.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>in_stock</availability>
       <g:price>27700000.00 INR</g:price>
       <g:brand>Chandrarang Group</g:brand>
       <g:mpn>PR1260002501760-4BHK</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Real Estate &gt; Luxury Apartments &gt; Wakad Pune</g:product_type>
+      <g:product_type>Real Estate &gt; Luxury Apartments &gt; 4 BHK Wakad Pune</g:product_type>
+      <g:size>1,851 Sq.Ft.</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>4 BHK</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>4 Corner Homes / Floor</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>1,851 Sq.Ft.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>EMBERCREST-3BHK-DUPLEX</g:id>
-      <g:title>Chandrarang The Embercrest 3 BHK Sky Duplex (1,862 Sq.Ft.) — Wakad, Pune</g:title>
-      <g:description>Two-level 3 BHK sky duplex residence with internal staircase and double-level spatial zoning in Wakad, West Pune.</g:description>
-      <g:link>https://chandrarangembercrest.in/price-cost-sheet/</g:link>
+      <g:title>Chandrarang The Embercrest 3 BHK Sky Duplex (1,862 Sq.Ft.) — Central Wakad, Pune</g:title>
+      <g:description>Two-level 3 BHK sky duplex residence (1,862 sq.ft. RERA carpet) with internal staircase, double-level spatial zoning, and elevated horizon views in Central Wakad, West Pune. Includes 60+ resort amenities, 3-level covered parking, and EV charging bays. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.</g:description>
+      <g:link>https://chandrarangembercrest.in/3-bhk-duplex-wakad/</g:link>
       <g:image_link>https://chandrarangembercrest.in/official/gallery/g4.webp</g:image_link>
+      <g:additional_image_link>https://chandrarangembercrest.in/official/floorplans/3bhk_detailed_dimensions.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>in_stock</availability>
       <g:price>36300000.00 INR</g:price>
       <g:brand>Chandrarang Group</g:brand>
       <g:mpn>PR1260002501760-3BHKD</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Real Estate &gt; Sky Duplexes &gt; Wakad Pune</g:product_type>
+      <g:product_type>Real Estate &gt; Sky Duplexes &gt; 3 BHK Duplex Wakad Pune</g:product_type>
+      <g:size>1,862 Sq.Ft.</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>3 BHK Duplex</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>Limited Sky Collection</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>1,862 Sq.Ft.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>EMBERCREST-4BHK-DUPLEX</g:id>
-      <g:title>Chandrarang The Embercrest 4 BHK Sky Duplex (2,048–2,920 Sq.Ft.) — Wakad, Pune</g:title>
-      <g:description>Bespoke 4 BHK sky villa duplex spanning 2,048 to 2,920 sq.ft. carpet area atop G+30 towers in Wakad, Pune.</g:description>
-      <g:link>https://chandrarangembercrest.in/4-bhk-luxury-apartments-wakad/</g:link>
+      <g:title>Chandrarang The Embercrest 4 BHK Sky Duplex (2,048–2,920 Sq.Ft.) — Central Wakad, Pune</g:title>
+      <g:description>Bespoke 4 BHK sky villa duplex spanning 2,048 to 2,920 sq.ft. RERA carpet atop G+30 towers in Central Wakad, Pune. 270-degree West Pune skyline views, private sky terrace, and 3.21-acre vehicle-free podium with 60+ amenities. MahaRERA: PR1260002501760. Concierge: +91 77440 09295.</g:description>
+      <g:link>https://chandrarangembercrest.in/4-bhk-duplex-wakad/</g:link>
       <g:image_link>https://chandrarangembercrest.in/official/gallery/g5.webp</g:image_link>
+      <g:additional_image_link>https://chandrarangembercrest.in/official/floorplans/4bhk_detailed_dimensions.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>in_stock</availability>
       <g:price>39900000.00 INR</g:price>
       <g:brand>Chandrarang Group</g:brand>
       <g:mpn>PR1260002501760-4BHKD</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Real Estate &gt; Sky Duplexes &gt; Wakad Pune</g:product_type>
+      <g:product_type>Real Estate &gt; Sky Duplexes &gt; 4 BHK Duplex Wakad Pune</g:product_type>
+      <g:size>2,048 - 2,920 Sq.Ft.</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>4 BHK Duplex</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>Bespoke G+30 Upper Tier</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>2,048 - 2,920 Sq.Ft.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>EMBERCREST-5BHK-DUPLEX</g:id>
-      <g:title>Chandrarang The Embercrest 5 BHK Crown Sky Duplex (3,120 Sq.Ft.) — Wakad, Pune</g:title>
-      <g:description>Limited-edition 5 BHK Crown Sky Duplex (3,120 sq.ft. RERA carpet) with 270-degree skyline views in Wakad, West Pune.</g:description>
+      <g:title>Chandrarang The Embercrest 5 BHK Crown Sky Duplex (3,120 Sq.Ft.) — Central Wakad, Pune</g:title>
+      <g:description>Limited-edition 5 BHK Crown Sky Duplex (3,120 sq.ft. RERA carpet) with 270-degree unobstructed Wakad &amp; Mula River horizon views atop 30-storey towers in Central Wakad, West Pune. Double-level penthouse entertaining decks, 60+ clubhouse amenities, MahaRERA: PR1260002501760. Concierge: +91 77440 09295.</g:description>
       <g:link>https://chandrarangembercrest.in/5-bhk-sky-duplex-wakad/</g:link>
       <g:image_link>https://chandrarangembercrest.in/official/floorplans/5_BHK_Duplex_3120.webp</g:image_link>
       <g:additional_image_link>https://chandrarangembercrest.in/official/gallery/g7.webp</g:additional_image_link>
+      <g:additional_image_link>https://chandrarangembercrest.in/official/amenities/pool.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>in_stock</availability>
       <g:price>58900000.00 INR</g:price>
       <g:brand>Chandrarang Group</g:brand>
       <g:mpn>PR1260002501760-5BHKD</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Real Estate &gt; Crown Penthouses &gt; Wakad Pune</g:product_type>
+      <g:product_type>Real Estate &gt; Crown Penthouses &gt; 5 BHK Crown Duplex Wakad Pune</g:product_type>
+      <g:size>3,120 Sq.Ft.</g:size>
+      <g:custom_label_0>Central Wakad, Pune</g:custom_label_0>
+      <g:custom_label_1>5 BHK Crown Duplex</g:custom_label_1>
+      <g:custom_label_2>MahaRERA PR1260002501760</g:custom_label_2>
+      <g:custom_label_3>Crown Penthouse Tier</g:custom_label_3>
+      <g:product_detail>
+        <g:section_name>Specifications</g:section_name>
+        <g:attribute_name>RERA Carpet Area</g:attribute_name>
+        <g:attribute_value>3,120 Sq.Ft.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Compliance</g:section_name>
+        <g:attribute_name>MahaRERA Registration</g:attribute_name>
+        <g:attribute_value>PR1260002501760 (Possession Dec 2029)</g:attribute_value>
+      </g:product_detail>
     </item>
   </channel>
 </rss>
